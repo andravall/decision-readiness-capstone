@@ -416,12 +416,12 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       code: "Q3.04",
       challengeName: "Build The Core",
       title: "MVP Core Build Portfolio (Make It Work. Prove It!)",
-      deliverable: "Aplikasi Core MVP Persisten (/q3-04-core), Backlog & 6 Uji Internal",
+      deliverable: "Aplikasi Core MVP Persisten (/q3-04-core), Backlog & 7 Uji Internal",
       status: "Aktif di Web · Lulus Uji Internal",
       tone: "good",
       completed: true,
-      summary: "Membangun fungsi inti yang benar-benar memproses data baru di rute /q3-04-core: pembuatan multi-usulan dengan validasi ketat, penyimpanan persisten localStorage, ekspor/impor tautan #snapshot=, evaluasi kesiapan dinamis, serta dokumentasi 6 uji internal (IT-01–IT-06).",
-      boundary: "Batas tahap: lulus verifikasi fungsional internal pada 6 skenario; hasil uji pengguna Q3.06 dicatat terpisah. H1 tetap inconclusive.",
+      summary: "Membangun fungsi inti yang benar-benar memproses data baru di rute /q3-04-core: pembuatan multi-usulan dengan validasi ketat, penyimpanan persisten localStorage, ekspor/impor tautan #snapshot=, evaluasi kesiapan dinamis, serta dokumentasi 7 uji internal (IT-01–IT-07).",
+      boundary: "Tujuh skenario lulus pemeriksaan fungsi internal. Hasil uji pengguna tercatat di Q3.06. H1 tetap inconclusive.",
       links: [
         {
           label: "Pengumpulan Notion",
@@ -450,7 +450,7 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       tone: "warn",
       completed: false,
       summary: "Mempresentasikan fungsi inti /q3-04-core, batasan H1 inconclusive, serta rancangan protokol pengujian kepada mentor untuk memperoleh umpan balik terarah dan rencana perbaikan sebelum uji pengguna.",
-      boundary: "Status saat ini: belum dilaksanakan; artefak demo /q3-03 dan /q3-04-core telah disiapkan sebagai bahan konsultasi.",
+      boundary: "Artefak demo tersedia sebagai bahan konsultasi. Pelaksanaan konsultasi dan masukan mentor belum tercatat dalam arsip.",
       links: [
         {
           label: "Brief Dosen",
@@ -510,18 +510,28 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
     {
       phase: "Q3",
       code: "Q3.08",
-      challengeName: "Find The Friction",
-      title: "Analisis Hambatan & Kebingungan Pengguna",
-      deliverable: "Target Output: UX Findings & Pain Point Report",
-      status: "Tahap Berikutnya",
-      tone: "neutral",
-      completed: false,
-      summary: "Memetakan titik gesekan aktual dari pengujian Q3.07—seperti penafsiran label tingkat kepastian (H2), keengganan memperbarui papan (H3), atau reaksi anggota terhadap status keputusan (H4).",
-      boundary: "Status saat ini: menunggu data observasi pengujian pengguna Q3.07.",
+      challengeName: "Build The Fix. Prove The Impact!",
+      title: "Sprint perbaikan dan uji ulang MVP",
+      deliverable: "Portofolio sebelum–sesudah, uji fungsi, dan laporan P01",
+      status: "Sprint terdokumentasi",
+      tone: "accent",
+      completed: true,
+      summary: "Panel keputusan kini menampilkan siapa yang masih perlu dikonfirmasi, alasan Final belum tersedia, dan opsi Sementara dalam satu tampilan.",
+      boundary: "Uji ulang berasal dari laporan tertulis satu peserta yang telah mengenal versi awal. Status submit di myITS belum terverifikasi.",
       links: [
         {
+          label: "MVP sprint",
+          href: "/q3-08",
+          kind: "internal"
+        },
+        {
+          label: "Pengumpulan Notion",
+          href: "https://app.notion.com/p/Q3-08_Mohammad-Ferdinand-Valliandra-42b7d157485d80eda924e365a4024fdd",
+          kind: "submission"
+        },
+        {
           label: "Brief Dosen",
-          href: "",
+          href: "https://idits.notion.site/40c333dd1d2880718cbad7ce9fd61789",
           kind: "brief"
         }
       ]
@@ -529,18 +539,23 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
     {
       phase: "Q3",
       code: "Q3.09",
-      challengeName: "Iterate Fast",
-      title: "Perbaikan Cepat MVP Berbasis Temuan Pengujian",
-      deliverable: "Target Output: Improved MVP Version & Change Log",
-      status: "Tahap Berikutnya",
-      tone: "neutral",
-      completed: false,
-      summary: "Melakukan iterasi terfokus pada antarmuka dan aturan alur Decision Readiness Board berdasarkan bukti friksi paling kritis yang ditemukan pada Q3.08.",
-      boundary: "Status saat ini: terjadwal sesudah sintesis UX Findings Q3.08.",
+      challengeName: "Ready? Show The Proof!",
+      title: "Tinjauan kesiapan dan demo MVP",
+      deliverable: "Portofolio kesiapan, demo, dan 11 pemeriksaan fungsi",
+      status: "Conditionally Ready",
+      tone: "warn",
+      completed: true,
+      summary: "Alur usulan, klarifikasi, Final, dan tinjau ulang berjalan pada demo dengan data contoh. Keputusan kesiapan mencakup demonstrasi dan uji terbatas.",
+      boundary: "Pengujian pada koordinator baru dan konteks nyata masih terbuka. Status submit di myITS belum terverifikasi.",
       links: [
         {
+          label: "Pengumpulan Notion",
+          href: "https://app.notion.com/p/Q3-09_Mohammad-Ferdinand-Valliandra-42d7d157485d8045800dee159ec9b0f2",
+          kind: "submission"
+        },
+        {
           label: "Brief Dosen",
-          href: "",
+          href: "https://idits.notion.site/40c333dd1d288010b9beef321df2ab3e",
           kind: "brief"
         }
       ]
@@ -548,18 +563,18 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
     {
       phase: "Q3",
       code: "Q3.10",
-      challengeName: "MVP Ready",
-      title: "Pemeriksaan Kesiapan Rilis MVP",
-      deliverable: "Target Output: Kesiapan MVP (pedoman rinci Notion dosen menyusul)",
-      status: "Peta Kurikulum",
-      tone: "neutral",
+      challengeName: "Prove Your Build!",
+      title: "Pembelaan MVP dan jejak keputusan",
+      deliverable: "Portofolio Evidence Defense, Scroll, dan Forum",
+      status: "Draf tersedia",
+      tone: "warn",
       completed: false,
-      summary: "Memverifikasi kestabilan fungsi utama, keterlacakan jejak perubahan, dan kesiapan instrumen sebelum memasuki evaluasi penggunaan di fase Transform.",
-      boundary: "Catatan sumber dosen: halaman tercantum di peta Quest 3 dengan rincian output yang masih menunggu publikasi pengampu.",
+      summary: "Draf merangkum bukti sejak penemuan masalah, demo MVP, kasus iterasi panel, batas kesiapan, dan lima tanya-jawab persiapan.",
+      boundary: "Status pengumpulan dan pelaksanaan pembelaan belum terverifikasi.",
       links: [
         {
           label: "Brief Dosen",
-          href: "",
+          href: "https://idits.notion.site/377333dd1d2880dc8672c06d5aed5615",
           kind: "brief"
         }
       ]
@@ -567,18 +582,18 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
     {
       phase: "Q3",
       code: "Q3.11",
-      challengeName: "Sprint Review",
-      title: "Tinjauan Capaian Sprint & Keterlacakan Backlog",
-      deliverable: "Target Output: Sprint Review Report (pedoman rinci menyusul)",
-      status: "Peta Kurikulum",
-      tone: "neutral",
+      challengeName: "The Growth Behind The Build!",
+      title: "Refleksi proses pembangunan",
+      deliverable: "Portofolio Growth Retrospective, Scroll, dan Forum",
+      status: "Draf tersedia",
+      tone: "warn",
       completed: false,
-      summary: "Meninjau ketercapaian backlog pengembangan, kendala teknis yang terselesaikan maupun tersisa, serta keselarasan produk dengan bukti kebutuhan awal.",
-      boundary: "Catatan sumber dosen: halaman tercantum di peta Quest 3 dengan rincian pedoman menyusul.",
+      summary: "Draf membahas tiga momen yang mengubah cara menilai rancangan, memprioritaskan hambatan, dan mendokumentasikan bukti, beserta tiga komitmen.",
+      boundary: "Status pengumpulan belum terverifikasi.",
       links: [
         {
           label: "Brief Dosen",
-          href: "",
+          href: "https://idits.notion.site/377333dd1d2880d09d5fdc2cf13e5483",
           kind: "brief"
         }
       ]
@@ -775,38 +790,43 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
     },
     {
       phase: "Q5",
-      code: "Q5.02 · E5Q04",
-      challengeName: "The Impact Defense",
-      title: "Sidang Akhir EAS/UAS: Presentasi, Demo & Pembelaan Bukti",
-      deliverable: "Target Output: Final Presentation, Live Demo, Impact Defense & Portfolio",
-      status: "Puncak EAS / UAS",
-      tone: "accent",
-      completed: false,
-      summary: "Puncak evaluasi akhir semester: mendemonstrasikan aplikasi secara langsung, memaparkan perjalanan bukti dari hulu ke hilir, serta mempertahankan setiap keputusan dan batas metodologis di hadapan penguji.",
-      boundary: "Status saat ini: sasaran akhir seluruh keterlacakan bukti pada portal ini.",
+      code: "Q5.02",
+      challengeName: "Prove Your Mastery",
+      title: "The Mastery Arena: From Evidence to Impact!",
+      deliverable: "Laporan keputusan inovasi berbasis bukti · EAS individu",
+      status: "Dikerjakan · Notion",
+      tone: "good",
+      completed: true,
+      summary: "Evaluasi Decision Readiness Board melalui empat CPMK: Discover, Validate, Build, dan Transform.",
+      boundary: "Halaman EAS di Notion telah dicocokkan dengan tugas dan identitas. Status pengumpulan dan penilaian di myITS Classroom belum terverifikasi.",
       links: [
         {
+          label: "Pengumpulan Notion",
+          href: "https://app.notion.com/p/idits/Q5-02_5026231159_Mohammad-Ferdinand-Valliandra-436333dd1d2880a988edc13a73b839ba",
+          kind: "submission"
+        },
+        {
           label: "Brief Dosen",
-          href: "",
+          href: "https://idits.notion.site/The-Mastery-Arena-From-Evidence-to-Impact-3f6333dd1d2880ec9ac0eb0dc22d03c0",
           kind: "brief"
         }
       ]
     },
     {
       phase: "Q5",
-      code: "Q5.03 · E5Q03",
+      code: "Q5.03",
       challengeName: "My Changemaker Story",
-      title: "Manifesto & Cerita Perubahan Diri Satu Semester",
-      deliverable: "Target Output: Personal Reflection & Digital Changemaker Manifesto",
-      status: "Peta Quest 5",
-      tone: "neutral",
+      title: "The Person I've Become!",
+      deliverable: "Video refleksi individu 3–5 menit, Scroll, dan Forum",
+      status: "Naskah video tersedia",
+      tone: "warn",
       completed: false,
-      summary: "Menuliskan refleksi komprehensif satu semester mengenai pembentukan disiplin riset pengguna, kejujuran bukti, dan rekayasa perangkat lunak berorientasi dampak.",
-      boundary: "Catatan metadata dosen: tercatat dengan kode E5Q03 pada basis data resmi SI Capstone.",
+      summary: "Naskah video lima bagian, peta perubahan diri, dan rencana visual autentik tersedia di Q5.03 beserta Scroll dan Forum.",
+      boundary: "Rekaman video dan status pengumpulan belum tersedia dalam arsip.",
       links: [
         {
           label: "Brief Dosen",
-          href: "",
+          href: "https://idits.notion.site/377333dd1d28806ab136eb410b01b546",
           kind: "brief"
         }
       ]
@@ -1227,12 +1247,12 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       code: "Q3.04",
       challengeName: "Build The Core",
       title: "MVP Core Build Portfolio (Make It Work. Prove It!)",
-      deliverable: "Persistent Core MVP (/q3-04-core), Sprint Backlog & 6 Internal Tests",
+      deliverable: "Persistent Core MVP (/q3-04-core), Sprint Backlog & 7 Internal Tests",
       status: "Live on Web · Internal Tests Passed",
       tone: "good",
       completed: true,
-      summary: "Built the working persistent core on /q3-04-core processing brand-new proposals with strict validation, localStorage persistence, #snapshot= link sharing, dynamic readiness evaluation, and 6 verified internal test scenarios (IT-01–IT-06).",
-      boundary: "Stage boundary: passed 6 internal functional test scenarios; Q3.06 documents participant testing separately. H1 remains inconclusive.",
+      summary: "Built the working persistent core on /q3-04-core processing brand-new proposals with strict validation, localStorage persistence, #snapshot= link sharing, dynamic readiness evaluation, and 7 verified internal test scenarios (IT-01–IT-07).",
+      boundary: "Seven scenarios passed internal functional checks. Q3.06 documents participant testing. H1 remains inconclusive.",
       links: [
         {
           label: "Notion Submission",
@@ -1261,7 +1281,7 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       tone: "warn",
       completed: false,
       summary: "Present the working /q3-04-core build, H1 inconclusive boundaries, and upcoming user-testing protocol to the mentor to gather actionable feedback and an iteration plan.",
-      boundary: "Current status: upcoming; /q3-03 and /q3-04-core builds are prepared for live walkthrough.",
+      boundary: "Demo artifacts are available for the consultation. The archive has yet to record a mentor meeting or feedback.",
       links: [
         {
           label: "Lecturer Brief",
@@ -1321,18 +1341,28 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
     {
       phase: "Q3",
       code: "Q3.08",
-      challengeName: "Find The Friction",
-      title: "Usability Friction & Confusion Analysis",
-      deliverable: "Target Output: UX Findings & Pain Point Report",
-      status: "Upcoming",
-      tone: "neutral",
-      completed: false,
-      summary: "Diagnose concrete usability bottlenecks observed in Q3.07—such as certainty label ambiguity (H2), update reluctance (H3), or member reactions to decision states (H4).",
-      boundary: "Current status: awaits empirical data from Q3.07.",
+      challengeName: "Build The Fix. Prove The Impact!",
+      title: "MVP Improvement Sprint and Retest",
+      deliverable: "Before-and-after portfolio, functional checks, and P01’s report",
+      status: "Sprint documented",
+      tone: "accent",
+      completed: true,
+      summary: "The decision panel now shows who still needs to confirm, why Final is unavailable, and the Provisional action together.",
+      boundary: "The retest comes from a written report by one participant familiar with the original version. myITS submission is unverified.",
       links: [
         {
+          label: "Sprint MVP",
+          href: "/q3-08",
+          kind: "internal"
+        },
+        {
+          label: "Notion Submission",
+          href: "https://app.notion.com/p/Q3-08_Mohammad-Ferdinand-Valliandra-42b7d157485d80eda924e365a4024fdd",
+          kind: "submission"
+        },
+        {
           label: "Lecturer Brief",
-          href: "",
+          href: "https://idits.notion.site/40c333dd1d2880718cbad7ce9fd61789",
           kind: "brief"
         }
       ]
@@ -1340,18 +1370,23 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
     {
       phase: "Q3",
       code: "Q3.09",
-      challengeName: "Iterate Fast",
-      title: "Evidence-Driven MVP Iteration",
-      deliverable: "Target Output: Improved MVP Version & Change Log",
-      status: "Upcoming",
-      tone: "neutral",
-      completed: false,
-      summary: "Execute targeted interface and workflow improvements on Decision Readiness Board addressing the highest-priority friction points identified in Q3.08.",
-      boundary: "Current status: scheduled after Q3.08 UX synthesis.",
+      challengeName: "Ready? Show The Proof!",
+      title: "MVP Readiness Review and Demo",
+      deliverable: "Readiness portfolio, demo, and 11 functional checks",
+      status: "Conditionally Ready",
+      tone: "warn",
+      completed: true,
+      summary: "The sample-data demo covers proposal, clarification, finalization, and review. The readiness decision covers demonstration and limited testing.",
+      boundary: "Testing with new coordinators in real settings is still pending. myITS submission is unverified.",
       links: [
         {
+          label: "Notion Submission",
+          href: "https://app.notion.com/p/Q3-09_Mohammad-Ferdinand-Valliandra-42d7d157485d8045800dee159ec9b0f2",
+          kind: "submission"
+        },
+        {
           label: "Lecturer Brief",
-          href: "",
+          href: "https://idits.notion.site/40c333dd1d288010b9beef321df2ab3e",
           kind: "brief"
         }
       ]
@@ -1359,18 +1394,18 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
     {
       phase: "Q3",
       code: "Q3.10",
-      challengeName: "MVP Ready",
-      title: "MVP Release Readiness Check",
-      deliverable: "Target Output: MVP Readiness (detailed instructor brief pending)",
-      status: "Course Map",
-      tone: "neutral",
+      challengeName: "Prove Your Build!",
+      title: "MVP Evidence and Decision Defense",
+      deliverable: "Evidence Defense Portfolio, Scroll, and Forum",
+      status: "Draft available",
+      tone: "warn",
       completed: false,
-      summary: "Verify core stability, audit-log traceability, and evaluation instrumentation prior to entering Quest 4 real-world impact checks.",
-      boundary: "Course map note: listed in official Quest 3 database with detailed rubric pending instructor release.",
+      summary: "The draft covers the evidence trail, MVP demo, decision panel iteration, readiness limits, and five practice Q&As.",
+      boundary: "Submission and delivery of the defense are unverified.",
       links: [
         {
           label: "Lecturer Brief",
-          href: "",
+          href: "https://idits.notion.site/377333dd1d2880dc8672c06d5aed5615",
           kind: "brief"
         }
       ]
@@ -1378,18 +1413,18 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
     {
       phase: "Q3",
       code: "Q3.11",
-      challengeName: "Sprint Review",
-      title: "Sprint Progress & Backlog Traceability Review",
-      deliverable: "Target Output: Sprint Review Report (detailed brief pending)",
-      status: "Course Map",
-      tone: "neutral",
+      challengeName: "The Growth Behind The Build!",
+      title: "Growth Retrospective",
+      deliverable: "Growth Retrospective Portfolio, Scroll, and Forum",
+      status: "Draft available",
+      tone: "warn",
       completed: false,
-      summary: "Audit completed vs remaining sprint backlog items, technical resolutions, and alignment against validated user needs.",
-      boundary: "Course map note: listed in official Quest 3 structure with detailed brief pending.",
+      summary: "The draft describes three moments that changed how I evaluate designs, prioritize friction, and document evidence, followed by three commitments.",
+      boundary: "Submission is unverified.",
       links: [
         {
           label: "Lecturer Brief",
-          href: "",
+          href: "https://idits.notion.site/377333dd1d2880d09d5fdc2cf13e5483",
           kind: "brief"
         }
       ]
@@ -1586,38 +1621,43 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
     },
     {
       phase: "Q5",
-      code: "Q5.02 · E5Q04",
-      challengeName: "The Impact Defense",
-      title: "Final Capstone Defense (EAS/UAS): Demo & Evidence Defense",
-      deliverable: "Target Output: Final Presentation, Live Demo, Impact Defense & Portfolio",
-      status: "Final Defense (EAS)",
-      tone: "accent",
-      completed: false,
-      summary: "Culminating final examination: live product demonstration, end-to-end evidence walkthrough, and rigorous defense of design decisions, validation outcomes, and boundaries.",
-      boundary: "Current status: culminating semester milestone supported by this unified evidence hub.",
+      code: "Q5.02",
+      challengeName: "Prove Your Mastery",
+      title: "The Mastery Arena: From Evidence to Impact!",
+      deliverable: "Evidence-Based Innovation Decision Report · Individual Final Exam",
+      status: "Work completed · Notion",
+      tone: "good",
+      completed: true,
+      summary: "Evaluation of the Decision Readiness Board across four course learning outcomes: Discover, Validate, Build, and Transform.",
+      boundary: "The Notion page was matched to the assignment and student. Submission and grading in myITS Classroom have yet to be verified.",
       links: [
         {
+          label: "Notion Submission",
+          href: "https://app.notion.com/p/idits/Q5-02_5026231159_Mohammad-Ferdinand-Valliandra-436333dd1d2880a988edc13a73b839ba",
+          kind: "submission"
+        },
+        {
           label: "Lecturer Brief",
-          href: "",
+          href: "https://idits.notion.site/The-Mastery-Arena-From-Evidence-to-Impact-3f6333dd1d2880ec9ac0eb0dc22d03c0",
           kind: "brief"
         }
       ]
     },
     {
       phase: "Q5",
-      code: "Q5.03 · E5Q03",
+      code: "Q5.03",
       challengeName: "My Changemaker Story",
-      title: "Full-Semester Changemaker Reflection & Manifesto",
-      deliverable: "Target Output: Personal Reflection & Digital Changemaker Manifesto",
-      status: "Quest 5 Roadmap",
-      tone: "neutral",
+      title: "The Person I've Become!",
+      deliverable: "Individual 3–5 minute reflection video, Scroll, and Forum",
+      status: "Video script available",
+      tone: "warn",
       completed: false,
-      summary: "Articulate a full-semester personal reflection on human-centered problem discovery, honest experimentation, and impact-focused engineering.",
-      boundary: "Course map note: cataloged under code E5Q03 in the official SI Capstone Notion database.",
+      summary: "Five-part video script, before-and-after transformation map, and authentic visual plan are drafted in Q5.03 alongside Scroll and Forum.",
+      boundary: "The archive has yet to record a video or a verified submission.",
       links: [
         {
           label: "Lecturer Brief",
-          href: "",
+          href: "https://idits.notion.site/377333dd1d28806ab136eb410b01b546",
           kind: "brief"
         }
       ]

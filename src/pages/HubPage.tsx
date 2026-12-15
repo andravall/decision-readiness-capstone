@@ -51,7 +51,7 @@ export const HubPage: React.FC = () => {
   const [searchQuery, setSearchQuery] = useState('');
   const [showAllQuests, setShowAllQuests] = useState(false);
   const [lightboxItem, setLightboxItem] = useState<VisualArtifactItem | null>(null);
-  const [copiedRoute, setCopiedRoute] = useState<'q303' | 'q304' | null>(null);
+  const [copiedRoute, setCopiedRoute] = useState<'q303' | 'q304' | 'q308' | null>(null);
   const [activeBentoIdx, setActiveBentoIdx] = useState(0);
   const [activeHubSection, setActiveHubSection] = useState<'top' | 'routes' | 'visuals' | 'trail'>(
     'top'
@@ -174,7 +174,7 @@ export const HubPage: React.FC = () => {
     activePhase === 'ALL' && stateFilter === 'all' && !qNorm && !showAllQuests;
   const visibleQuests = shouldTruncate ? filteredQuests.slice(0, 8) : filteredQuests;
 
-  const handleCopyLink = (path: string, which: 'q303' | 'q304') => {
+  const handleCopyLink = (path: string, which: 'q303' | 'q304' | 'q308') => {
     const fullUrl = `${window.location.origin}${path}`;
     const finish = () => {
       setCopiedRoute(which);
@@ -507,6 +507,13 @@ export const HubPage: React.FC = () => {
                   <ArrowRightIcon size={11} />
                 </span>
               </Link>
+              <Link to="/q3-08" className="mini-route-tag is-sprint interactive-icon-trigger">
+                <span>/q3-08</span>
+                <span className="mini-route-end">
+                  <span>Sprint F1</span>
+                  <ArrowRightIcon size={11} />
+                </span>
+              </Link>
             </div>
             <p className="diag-subtext">{t.hub.ep4Note}</p>
           </article>
@@ -637,6 +644,53 @@ export const HubPage: React.FC = () => {
               <ArrowRightIcon size={13} />
             </Link>
           </article>
+
+          <article className="dock-card featured-amber interactive-icon-trigger">
+            <div>
+              <div className="dock-card-head-row">
+                <span className="dock-icon-medallion tone-warn">
+                  <ShieldLockIcon size={22} />
+                </span>
+                <span className="pill warn">{t.hub.cardQ308Pill}</span>
+              </div>
+              <h3>{t.hub.cardQ308Title}</h3>
+              <p>{t.hub.cardQ308Body}</p>
+
+              <div className="dock-feature-strip">
+                <span className="dock-feature-chip">
+                  <ShieldLockIcon size={13} />
+                  <span>{locale === 'id' ? 'Alasan Final Tertunda' : 'Locked-Final Context'}</span>
+                </span>
+                <span className="dock-feature-chip">
+                  <UsersCheckIcon size={13} />
+                  <span>{locale === 'id' ? 'Nama Penghalang' : 'Blocking Names'}</span>
+                </span>
+                <span className="dock-feature-chip">
+                  <ChatClarifyIcon size={13} />
+                  <span>{locale === 'id' ? 'Aksi Sementara' : 'Provisional CTA'}</span>
+                </span>
+              </div>
+
+              <div className="route-bar">
+                <span>/q3-08</span>
+                <button
+                  type="button"
+                  className="route-copy-inline"
+                  onClick={() => handleCopyLink('/q3-08', 'q308')}
+                >
+                  {copiedRoute === 'q308' ? <CheckMiniIcon size={12} /> : <ShareLinkIcon size={12} />}
+                  <span>
+                    {copiedRoute === 'q308' ? t.hub.cardQ308Copied : t.hub.cardQ308CopyBtn}
+                  </span>
+                </button>
+              </div>
+            </div>
+            <Link className="btn btn-full interactive-icon-trigger" to="/q3-08">
+              <ShieldLockIcon size={15} />
+              <span>{t.hub.cardQ308OpenBtn}</span>
+              <ArrowRightIcon size={13} />
+            </Link>
+          </article>
         </section>
 
         {/* 02 // INTERACTIVE CAD BLUEPRINT STUDIO */}
@@ -695,7 +749,7 @@ export const HubPage: React.FC = () => {
             </div>
             <div className="tmh-tile">
               <strong className="tmh-num muted">{upcomingCount}</strong>
-              <span className="tmh-lbl">{locale === 'id' ? 'Tahap Lanjut' : 'Upcoming'}</span>
+              <span className="tmh-lbl">{locale === 'id' ? 'Draf & Rencana' : 'Drafts & Plans'}</span>
             </div>
           </div>
 
@@ -813,7 +867,7 @@ export const HubPage: React.FC = () => {
                 >
                   <span className="hide-mobile">{t.hub.stateFilterUpcoming(upcomingCount)}</span>
                   <span className="mobile-only-label">
-                    {locale === 'id' ? `Lanjutan (${upcomingCount})` : `Next (${upcomingCount})`}
+                    {locale === 'id' ? `Draf (${upcomingCount})` : `Drafts (${upcomingCount})`}
                   </span>
                 </button>
               </div>
