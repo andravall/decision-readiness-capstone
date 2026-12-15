@@ -38,27 +38,20 @@ export const TopNavbar: React.FC<TopNavbarProps> = ({ mode, rightSlot }) => {
       <div className="container">
         <div className="topbar-capsule">
           <div className="topbar-row">
-            {mode === 'q308' ? (
-              <div className="brand">
-                {BrandEmblem}
-                <div className="brand-meta">
-                  <span className="brand-name brand-full">{brandTitle}</span>
-                  <span className="brand-name brand-compact">{compactBrandTitle}</span>
-                  <span className="brand-tag">{badgeText}</span>
-                </div>
+            <Link className="brand" to="/">
+              {BrandEmblem}
+              <div className="brand-meta">
+                <span className="brand-name brand-full">{brandTitle}</span>
+                <span className="brand-name brand-compact">{compactBrandTitle}</span>
+                <span
+                  className={`brand-tag${
+                    mode === 'q304' ? ' tone-good' : mode === 'q308' ? ' tone-warn' : ''
+                  }`}
+                >
+                  {badgeText}
+                </span>
               </div>
-            ) : (
-              <Link className="brand" to="/">
-                {BrandEmblem}
-                <div className="brand-meta">
-                  <span className="brand-name brand-full">{brandTitle}</span>
-                  <span className="brand-name brand-compact">{compactBrandTitle}</span>
-                  <span className={`brand-tag${mode === 'q304' ? ' tone-good' : ''}`}>
-                    {badgeText}
-                  </span>
-                </div>
-              </Link>
-            )}
+            </Link>
 
             {mode === 'hub' && (
               <nav className="top-nav-desktop" aria-label="Hub sections">
@@ -81,7 +74,7 @@ export const TopNavbar: React.FC<TopNavbarProps> = ({ mode, rightSlot }) => {
             )}
 
             <div className="topbar-right">
-              {mode === 'q304' && (
+              {(mode === 'q304' || mode === 'q308') && (
                 <Link className="btn btn-sm interactive-icon-trigger" to="/">
                   <CompassHubIcon size={13} />
                   <span className="hide-mobile">

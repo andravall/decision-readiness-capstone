@@ -749,7 +749,7 @@ export const HubPage: React.FC = () => {
             </div>
             <div className="tmh-tile">
               <strong className="tmh-num muted">{upcomingCount}</strong>
-              <span className="tmh-lbl">{locale === 'id' ? 'Draf & Rencana' : 'Drafts & Plans'}</span>
+              <span className="tmh-lbl">{locale === 'id' ? 'Draf / Peta' : 'Draft / Plan'}</span>
             </div>
           </div>
 

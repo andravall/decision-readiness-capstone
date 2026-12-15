@@ -234,6 +234,7 @@ export interface TranslationDictionary {
     inlineAddBtn: string;
     clearAllBtn: string;
     footerNote: string;
+    footerNoteSprint: string;
     sampleTitle: string;
     sampleMode: string;
     savedProposalEyebrow: (at: string) => string;
@@ -603,6 +604,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       inlineAddBtn: '+ Tambah',
       clearAllBtn: 'Bersihkan semua data lokal',
       footerNote: 'MVP Core Build Q3.04 · Data usulan baru diproses nyata dan disimpan persisten pada localStorage peramban tanpa kredensial eksternal.',
+      footerNoteSprint: 'MVP Sprint Q3.08 · Panel keputusan diperbarui dengan ringkasan kesiapan, daftar penghalang, dan tombol Sementara dalam satu pandangan; data tersimpan lokal di localStorage.',
       sampleTitle: 'Sinkronisasi Backlog Sprint Kelompok',
       sampleMode: 'Daring (Google Meet)',
       savedProposalEyebrow: (at) => `Usulan jadwal tersimpan · Diperbarui ${at}`,
@@ -1036,6 +1038,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       inlineAddBtn: '+ Add',
       clearAllBtn: 'Clear all local data',
       footerNote: 'Q3.04 Core MVP Build · New proposals are processed dynamically and persisted in browser localStorage with zero external credentials.',
+      footerNoteSprint: 'Q3.08 Improvement Sprint · Updated decision panel surfaces readiness summary, blocking names, and Provisional action together; state persists in localStorage.',
       sampleTitle: 'Team Sprint Backlog Sync',
       sampleMode: 'Online (Google Meet)',
       savedProposalEyebrow: (at) => `Saved schedule proposal · Updated ${at}`,

@@ -186,6 +186,12 @@ button {
   color: var(--good-ink);
 }
 
+.brand-tag.tone-warn {
+  background: var(--warn-bg);
+  border-color: var(--warn-border);
+  color: var(--warn-ink);
+}
+
 /* Desktop Center Segmented Nav */
 .top-nav-desktop {
   display: inline-flex;
@@ -4592,9 +4598,10 @@ a:focus-visible,
 
   .tmh-lbl {
     font-family: var(--font-mono);
-    font-size: 9.8px;
+    font-size: 9.4px;
     font-weight: 600;
     color: var(--ink-muted);
+    line-height: 1.2;
     white-space: nowrap;
   }
 
@@ -4863,6 +4870,13 @@ a:focus-visible,
 
   .diagnostics .diag-card:not(:first-child) .diag-head > span:last-child {
     display: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .field-cols-2 {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
   }
 }
 

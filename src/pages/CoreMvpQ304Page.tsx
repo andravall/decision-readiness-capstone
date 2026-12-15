@@ -978,7 +978,7 @@ export const CoreMvpQ304Page: React.FC<{ sprint?: boolean }> = ({ sprint = false
         )}
 
         <footer className="workspace-footer">
-          <span>{t.q304.footerNote}</span>
+          <span>{sprint ? t.q304.footerNoteSprint : t.q304.footerNote}</span>
           {store.proposals.length > 0 && (
             <button
               type="button"
