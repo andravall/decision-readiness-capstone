@@ -311,7 +311,6 @@ export interface TranslationDictionary {
     filterQ1: (n: number) => string;
     filterQ2: (n: number) => string;
     filterQ3: (n: number) => string;
-    filterQ4: (n: number) => string;
     filterQ5: (n: number) => string;
     stateFilterAll: string;
     stateFilterDone: (n: number) => string;
@@ -696,7 +695,6 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       filterQ1: (n) => `Q1 · Discover (${n})`,
       filterQ2: (n) => `Q2 · Validate (${n})`,
       filterQ3: (n) => `Q3 · Build (${n})`,
-      filterQ4: (n) => `Q4 · Transform (${n})`,
       filterQ5: (n) => `Q5 · Legacy (${n})`,
       stateFilterAll: 'Semua Tahap',
       stateFilterDone: (n) => `Selesai & Aktif (${n})`,
@@ -1130,7 +1128,6 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       filterQ1: (n) => `Q1 · Discover (${n})`,
       filterQ2: (n) => `Q2 · Validate (${n})`,
       filterQ3: (n) => `Q3 · Build (${n})`,
-      filterQ4: (n) => `Q4 · Transform (${n})`,
       filterQ5: (n) => `Q5 · Legacy (${n})`,
       stateFilterAll: 'All Stages',
       stateFilterDone: (n) => `Completed & Active (${n})`,

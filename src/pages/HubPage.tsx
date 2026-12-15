@@ -46,7 +46,7 @@ const NEXT_MINI_STATUS: Record<MiniStatus, MiniStatus> = {
 export const HubPage: React.FC = () => {
   const { locale, t } = useLanguage();
   const { theme } = useTheme();
-  const [activePhase, setActivePhase] = useState<'ALL' | 'Q1' | 'Q2' | 'Q3' | 'Q4' | 'Q5'>('ALL');
+  const [activePhase, setActivePhase] = useState<'ALL' | 'Q1' | 'Q2' | 'Q3' | 'Q5'>('ALL');
   const [stateFilter, setStateFilter] = useState<'all' | 'done' | 'upcoming'>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [showAllQuests, setShowAllQuests] = useState(false);
@@ -142,7 +142,7 @@ export const HubPage: React.FC = () => {
   const ringOffset = ringC - (heroPct / 100) * ringC;
 
   const allQuests = t.hub.quests;
-  const countByPhase = (ph: 'Q1' | 'Q2' | 'Q3' | 'Q4' | 'Q5') =>
+  const countByPhase = (ph: 'Q1' | 'Q2' | 'Q3' | 'Q5') =>
     allQuests.filter((q) => q.phase === ph).length;
 
   const doneCount = allQuests.filter((q) => q.completed).length;
@@ -187,7 +187,12 @@ export const HubPage: React.FC = () => {
     }
   };
 
-  const submittedPct = Math.round((submittedNotionCount / allQuests.length) * 100);
+  const notionOnlyCount = allQuests.filter(
+    (q) =>
+      q.links?.some((l) => l.kind === 'submission') &&
+      !q.links?.some((l) => l.kind === 'internal')
+  ).length;
+  const submittedPct = Math.round((notionOnlyCount / allQuests.length) * 100);
   const liveWebPct = Math.round((liveWebCount / allQuests.length) * 100);
 
   const renderMiniStatusBadge = (st: MiniStatus) => {
@@ -799,7 +804,6 @@ export const HubPage: React.FC = () => {
                   { key: 'Q1', label: t.hub.filterQ1(countByPhase('Q1')) },
                   { key: 'Q2', label: t.hub.filterQ2(countByPhase('Q2')) },
                   { key: 'Q3', label: t.hub.filterQ3(countByPhase('Q3')) },
-                  { key: 'Q4', label: t.hub.filterQ4(countByPhase('Q4')) },
                   { key: 'Q5', label: t.hub.filterQ5(countByPhase('Q5')) }
                 ] as const
               ).map((f) => (
@@ -991,8 +995,8 @@ export const HubPage: React.FC = () => {
                     ? 'Ringkas tampilan daftar'
                     : 'Collapse stage list'
                   : locale === 'id'
-                    ? `Tampilkan seluruh ${filteredQuests.length} tahapan (Q1.02–Q5.04)`
-                    : `Explore all ${filteredQuests.length} stages (Q1.02–Q5.04)`}
+                    ? `Tampilkan seluruh ${filteredQuests.length} tahapan (Q1.02–Q5.03)`
+                    : `Explore all ${filteredQuests.length} stages (Q1.02–Q5.03)`}
               </span>
               {showAllQuests ? <ChevronUpIcon size={14} /> : <ChevronDownIcon size={14} />}
             </button>
