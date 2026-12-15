@@ -42,7 +42,7 @@ export const DiagramLightbox: React.FC<DiagramLightboxProps> = ({ artifact, onCl
     <div className="lightbox" role="dialog" aria-modal="true" aria-label={artifact.title}>
       <div className="lightbox-bar">
         <strong style={{ fontSize: '13.5px' }}>
-          {artifact.tab} — {artifact.title}
+          {artifact.tab} · {artifact.title}
         </strong>
         <div style={{ display: 'flex', alignItems: 'center', gap: '6px', flexWrap: 'wrap' }}>
           <button type="button" className="btn btn-sm" onClick={() => setZoomed(false)}>

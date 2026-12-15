@@ -347,45 +347,45 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       available_certain: {
         label: 'Tersedia · pasti',
         short: 'pasti',
-        desc: 'Menyatakan siap hadir dengan kepastian penuh pada waktu usulan.'
+        desc: 'Sudah pasti bisa hadir pada waktu yang diusulkan.'
       },
       maybe_tentative: {
         label: 'Mungkin · tentatif',
         short: 'tentatif',
-        desc: 'Menunjukkan minat hadir namun masih bersyarat atau belum mengikat komitmen.'
+        desc: 'Berminat hadir, tetapi masih bersyarat atau belum pasti.'
       },
       unknown_schedule: {
         label: 'Belum tahu',
         short: 'belum tahu',
-        desc: 'Sudah membalas pesan namun belum mengetahui kepastian jadwal pribadinya.'
+        desc: 'Sudah membalas, tetapi belum tahu kepastian jadwal pribadinya.'
       },
       no_response: {
         label: 'Belum menjawab',
         short: 'belum balas',
-        desc: 'Belum memberikan respons di ruang percakapan kelompok.'
+        desc: 'Belum membalas pesan di grup.'
       },
       unavailable: {
         label: 'Tidak tersedia',
         short: 'berhalangan',
-        desc: 'Menyatakan tidak dapat hadir pada waktu yang diusulkan.'
+        desc: 'Tidak bisa hadir pada waktu yang diusulkan.'
       }
     },
     statuses: {
       proposal: {
         label: 'Usulan',
-        caption: 'Usulan waktu terbuka. Koordinator memeriksa kelengkapan respons sebelum bertindak.'
+        caption: 'Usulan waktu terbuka. Koordinator memeriksa kelengkapan respons sebelum mengambil keputusan.'
       },
       provisional: {
         label: 'Sementara',
-        caption: 'Menunggu konfirmasi anggota wajib. Jadwal belum dijanjikan sebagai keputusan final.'
+        caption: 'Menunggu konfirmasi anggota wajib. Jadwal belum ditetapkan sebagai keputusan final.'
       },
       final: {
         label: 'Final',
-        caption: 'Jadwal telah ditegaskan secara sadar oleh koordinator beserta alasan tertulis.'
+        caption: 'Jadwal sudah ditetapkan oleh koordinator lengkap dengan alasan tertulis.'
       },
       needs_review: {
         label: 'Perlu tinjau ulang',
-        caption: 'Ada perubahan respons sesudah jadwal final ditetapkan. Periksa kembali kelayakan jadwal.'
+        caption: 'Ada jawaban yang berubah sesudah jadwal final ditetapkan. Periksa kembali kelayakan jadwal.'
       }
     },
     protocolSteps: {
@@ -393,8 +393,8 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       s2: 'Sementara · klarifikasi',
       s3: 'Final · ditetapkan',
       drift: 'Perlu tinjau ulang',
-      agencyNote: 'Keputusan final ditetapkan secara sadar oleh koordinator',
-      persistentNote: 'Data persisten localStorage'
+      agencyNote: 'Jadwal final ditetapkan langsung oleh koordinator',
+      persistentNote: 'Tersimpan di localStorage'
     },
     common: {
       statusDecisionLabel: 'Status keputusan',
@@ -460,14 +460,14 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       check1Wait: (r, t) => `Belum (${r}/${t})`,
       check2Label: (ctx) => `Konteks anggota opsional (${ctx})`,
       check2Info: 'Tercatat',
-      check3Label: 'Alasan keputusan ditulis sadar oleh koordinator',
+      check3Label: 'Alasan keputusan ditulis oleh koordinator',
       check3Required: 'Wajib diisi',
       check3Locked: 'Menunggu syarat',
       allMetCalloutTitle: 'Syarat kehadiran wajib terpenuhi',
-      allMetCalloutBody: 'Seluruh anggota wajib hadir sudah memastikan siap hadir. Tuliskan dasar keputusan sebelum mengunci status Final.',
+      allMetCalloutBody: 'Semua anggota wajib hadir sudah memastikan bisa hadir. Tulis alasan keputusan sebelum mengunci status Final.',
       reasonLabel: 'Alasan menetapkan jadwal final',
-      reasonHint: 'Catatan ini menjadi dasar pengumuman dan tetap tersimpan bila nanti terjadi perubahan.',
-      reasonPlaceholder: 'Contoh: Ketiga anggota wajib sudah memastikan hadir; anggota yang berhalangan bersifat opsional.',
+      reasonHint: 'Alasan ini ikut masuk ke pengumuman dan tetap tersimpan jika nanti ada perubahan.',
+      reasonPlaceholder: 'Contoh: Ketiga anggota wajib sudah pasti hadir; anggota yang berhalangan bersifat opsional.',
       reasonEmptyError: 'Isi alasan keputusan sebelum menetapkan jadwal final.',
       lockFinalBtn: 'Tetapkan jadwal final',
       blockedCalloutTitle: 'Belum dapat ditetapkan sebagai Final',
@@ -481,7 +481,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       waPreviewBadgeReady: 'Siap salin',
       waAnnounceEyebrow: 'Pengumuman kelompok',
       waAnnounceTitle: 'Pengumuman jadwal',
-      waAnnounceLead: 'Pratinjau pesan WhatsApp untuk mengumumkan jadwal yang telah ditetapkan beserta dasar keputusannya.',
+      waAnnounceLead: 'Pratinjau pesan WhatsApp untuk mengumumkan jadwal final beserta alasannya.',
       waPreviewHeaderFinal: 'Pratinjau pesan pengumuman',
       announcedRecordedAt: (at) => `Sudah ditandai diumumkan pada ${at}.`,
       markAnnouncedSimBtn: 'Tandai diumumkan (simulasi)',
@@ -490,22 +490,22 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       boardFinalEyebrow: (at) => `Ditetapkan ${at}`,
       boardFinalTitle: 'Jadwal ditetapkan',
       boardFinalReasonTitle: 'Alasan penetapan final',
-      boardFinalAnnouncedSub: (at) => `Status pengumuman: telah ditandai diumumkan pada ${at}. Jika ada anggota mengubah jawaban, board otomatis menandai peninjauan ulang.`,
-      boardFinalReadySub: 'Jadwal sudah berstatus Final. Buka pratinjau pengumuman untuk membagikan kepastian waktu ke grup WhatsApp.',
+      boardFinalAnnouncedSub: (at) => `Sudah ditandai diumumkan pada ${at}. Jika ada jawaban yang berubah, status otomatis beralih ke Perlu tinjau ulang.`,
+      boardFinalReadySub: 'Jadwal sudah berstatus Final. Buka pratinjau pengumuman untuk dibagikan ke grup WhatsApp.',
       openAnnounceBtn: 'Lihat pengumuman',
       inspectRulesBtn: 'Periksa aturan',
-      boardDriftEyebrow: 'Peringatan kemutakhiran',
+      boardDriftEyebrow: 'Peringatan perubahan',
       boardDriftBadge: 'Pasca-final',
       boardDriftTitle: 'Respons berubah setelah final',
-      boardDriftCalloutTitle: 'Keputusan lama tidak lagi mutakhir',
+      boardDriftCalloutTitle: 'Keputusan lama perlu diperiksa lagi',
       boardDriftChangePrefix: 'Perubahan:',
       boardDriftBlockingMsg: (list) => `Anggota wajib yang kembali menghalangi jadwal final: ${list}.`,
-      boardDriftStillMetMsg: 'Seluruh anggota wajib masih tersedia pasti, namun perubahan pasca-final perlu diperiksa kembali oleh koordinator.',
+      boardDriftStillMetMsg: 'Semua anggota wajib masih pasti hadir, tetapi perubahan sesudah final tetap perlu diperiksa koordinator.',
       reReviewBtn: 'Tinjau keputusan ulang',
       prevReasonTitle: (at) => `Alasan final sebelumnya (${at}):`,
       boardReadyTitle: 'Siap untuk ditinjau',
       boardReadyCalloutTitle: 'Respons wajib telah lengkap',
-      boardReadyCalloutBody: 'Seluruh anggota wajib sudah menyatakan tersedia dengan pasti. Keputusan final tidak terjadi otomatis—koordinator perlu meninjau dan mencatat alasannya.',
+      boardReadyCalloutBody: 'Semua anggota wajib sudah menyatakan pasti hadir. Jadwal final tidak terkunci otomatis; koordinator perlu meninjau dan menuliskan alasannya.',
       reviewDecisionBtn: 'Tinjau keputusan',
       boardWaitEyebrowProvisional: 'Menunggu balasan WA',
       boardWaitEyebrowInitial: 'Pemeriksaan awal',
@@ -573,15 +573,15 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       toastAnnounced: (at) => `Pengumuman jadwal dicatat dalam riwayat simulasi (${at}).`
     },
     q304: {
-      emptyEyebrow: 'Ruang kerja kosong · Mulai dari data nyata',
+      emptyEyebrow: 'Ruang kerja kosong · Mulai dari data baru',
       addEyebrow: 'Tambah usulan jadwal baru',
       emptyHeading: 'Buat usulan pertemuan pertama',
       addHeading: 'Buat usulan pertemuan baru',
-      builderSub: 'Masukkan rincian waktu dan daftar anggota kelompok. Data diproses secara nyata dan langsung tersimpan pada penyimpanan lokal peramban.',
+      builderSub: 'Masukkan jadwal dan daftar anggota kelompok. Data langsung diproses dan disimpan di penyimpanan lokal peramban.',
       fillSampleBtn: 'Isi contoh cepat',
       closeBuilderBtn: 'Tutup formulir',
       formErrorHeading: 'Periksa kembali isian formulir:',
-      panel1Title: '1. Konteks waktu & kanal pertemuan',
+      panel1Title: '1. Waktu dan lokasi pertemuan',
       titleLabel: 'Judul pertemuan',
       titlePlaceholder: 'Contoh: Rapat Evaluasi Sprint Kelompok 4',
       dateLabel: 'Tanggal usulan',
@@ -589,12 +589,12 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       tzLabel: 'Zona waktu',
       modeLabel: 'Format / lokasi',
       modePlaceholder: 'Contoh: Daring (Google Meet) atau Perpustakaan',
-      ruleHint: 'Aturan kesiapan inti: seluruh anggota Wajib hadir harus berstatus Tersedia · pasti sebelum koordinator mengunci status Final.',
-      panel2Title: '2. Daftar anggota & status awal',
+      ruleHint: 'Aturan kesiapan: semua anggota Wajib hadir harus berstatus Tersedia · pasti sebelum status Final dikunci.',
+      panel2Title: '2. Daftar anggota dan status awal',
       min2Label: 'Min. 2 anggota',
       memberPlaceholder: (i) => `Nama anggota ${i}`,
       addRowBtn: '+ Tambah baris anggota',
-      builderFooterHint: 'Seluruh validasi input diperiksa sebelum usulan disimpan ke penyimpanan lokal.',
+      builderFooterHint: 'Semua isian diperiksa sebelum disimpan ke penyimpanan lokal.',
       submitProposalBtn: 'Simpan & buka board usulan',
       copySnapshotBtn: 'Salin tautan snapshot',
       snapshotCopied: 'Tautan snapshot disalin',
@@ -602,8 +602,8 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       inlineAddPlaceholder: 'Tambah anggota susulan...',
       inlineAddBtn: '+ Tambah',
       clearAllBtn: 'Bersihkan semua data lokal',
-      footerNote: 'MVP Core Build Q3.04 · Data usulan baru diproses nyata dan disimpan persisten pada localStorage peramban tanpa kredensial eksternal.',
-      footerNoteSprint: 'MVP Sprint Q3.08 · Panel keputusan diperbarui dengan ringkasan kesiapan, daftar penghalang, dan tombol Sementara dalam satu pandangan; data tersimpan lokal di localStorage.',
+      footerNote: 'MVP Core Build Q3.04 · Usulan baru diproses dan disimpan di localStorage peramban tanpa akun atau server tambahan.',
+      footerNoteSprint: 'MVP Sprint Q3.08 · Panel keputusan menampilkan ringkasan kesiapan, nama yang belum pasti, dan tombol Sementara dalam satu tampilan; data tersimpan di localStorage.',
       sampleTitle: 'Sinkronisasi Backlog Sprint Kelompok',
       sampleMode: 'Daring (Google Meet)',
       savedProposalEyebrow: (at) => `Usulan jadwal tersimpan · Diperbarui ${at}`,
@@ -613,84 +613,84 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
           case 'title_short':
             return 'Judul pertemuan wajib diisi (minimal 3 karakter, bukan spasi kosong).';
           case 'date_invalid':
-            return 'Tanggal pertemuan wajib dipilih secara lengkap.';
+            return 'Pilih tanggal pertemuan terlebih dahulu.';
           case 'time_invalid':
-            return 'Waktu pertemuan wajib diisi.';
+            return 'Isi jam mulai pertemuan terlebih dahulu.';
           case 'min_members':
-            return 'Masukkan minimal 2 anggota kelompok dengan nama yang tidak kosong.';
+            return 'Masukkan minimal 2 anggota dengan nama yang tidak kosong.';
           case 'duplicate_names':
-            return `Terdapat nama anggota ganda (${err.names.join(', ')}). Gunakan nama unik agar status tidak tertukar.`;
+            return `Ada nama anggota yang sama (${err.names.join(', ')}). Gunakan nama berbeda agar status tidak tertukar.`;
           case 'no_required_member':
-            return 'Tandai minimal 1 anggota sebagai Wajib hadir untuk mengevaluasi syarat kesiapan keputusan.';
+            return 'Tandai minimal 1 anggota sebagai Wajib hadir agar kesiapan keputusan bisa dihitung.';
         }
       },
-      toastCreated: (t) => `Usulan "${t}" berhasil disimpan dan dievaluasi.`,
+      toastCreated: (t) => `Usulan "${t}" tersimpan dan siap ditinjau.`,
       toastDeleted: (t) => `Usulan "${t}" dihapus dari penyimpanan lokal.`,
-      toastCleared: 'Seluruh data usulan lokal telah dibersihkan.',
-      toastSnapshotLoaded: (t) => `Usulan "${t}" dimuat dari tautan snapshot dan disimpan ke perangkat.`,
+      toastCleared: 'Semua data usulan lokal sudah dibersihkan.',
+      toastSnapshotLoaded: (t) => `Usulan "${t}" dimuat dari tautan snapshot dan disimpan di perangkat ini.`,
       toastSnapshotInvalid: 'Tautan snapshot tidak valid atau terpotong.',
-      toastInlineNameEmpty: 'Masukkan nama anggota sebelum menambahkan ke daftar.',
-      toastInlineDupe: (n) => `Anggota bernama "${n}" sudah terdaftar pada usulan ini.`,
-      toastInlineAdded: (n) => `Anggota "${n}" berhasil ditambahkan dan disimpan.`,
-      toastMinOneRequired: 'Tidak dapat mengubah peran: minimal harus ada 1 anggota Wajib hadir pada usulan.'
+      toastInlineNameEmpty: 'Masukkan nama anggota sebelum menambahkannya.',
+      toastInlineDupe: (n) => `Anggota bernama "${n}" sudah ada di usulan ini.`,
+      toastInlineAdded: (n) => `Anggota "${n}" ditambahkan dan disimpan.`,
+      toastMinOneRequired: 'Peran tidak dapat diubah karena minimal harus ada 1 anggota Wajib hadir.'
     },
     hub: {
       eyebrow: 'SI Capstone: Digital Innovation for Real-World Impact · Gasal 2026/2027',
-      heroTitle: 'Dari balasan chat yang tersebar menuju keputusan jadwal yang dapat dijelaskan.',
-      heroLead: 'Dokumentasi riset dan produk interaktif mengenai cara kelompok mahasiswa menyepakati jadwal pertemuan melalui WhatsApp—menyatukan status ketersediaan, tingkat kepastian, anggota wajib hadir, dan alasan keputusan dalam satu papan kesiapan.',
+      heroTitle: 'Dari balasan chat yang tersebar ke keputusan jadwal yang jelas alasannya.',
+      heroLead: 'Catatan riset dan aplikasi interaktif tentang cara kelompok mahasiswa menentukan jadwal pertemuan lewat WhatsApp. Papan ini menyatukan status respons, tingkat kepastian, anggota wajib hadir, dan alasan keputusan di satu tempat.',
       authorChipLabel: 'Penyusun:',
       workModeChip: 'Q1.02 bersama M. Faiz Roihan · Mulai Q1.03 individu',
       questionLabel: 'Pertanyaan utama proyek',
       questionQuote: '“Kapan respons anggota sudah cukup untuk menetapkan jadwal pertemuan kelompok yang dapat dijalankan?”',
       candidateSummaryLabel: 'Kandidat solusi:',
-      candidateSummaryBody: 'Decision Readiness Board dengan Confirmation Protocol — menyatukan status respons, tingkat kepastian, penanda anggota wajib hadir, alasan keputusan koordinator, dan jejak perubahan, dengan WhatsApp tetap sebagai kanal percakapan serta pengumuman.',
-      ep1Label: 'Temuan kunci Q1',
+      candidateSummaryBody: 'Decision Readiness Board dengan Confirmation Protocol menyatukan status respons, tingkat kepastian, penanda anggota wajib hadir, alasan keputusan koordinator, dan jejak perubahan, sementara WhatsApp tetap dipakai untuk klarifikasi dan pengumuman.',
+      ep1Label: 'Temuan inti Q1',
       ep1Val: 'Tersedia ≠ Berkomitmen',
-      ep1Note: 'Belum menjawab, tentatif, tersedia pasti, dan komitmen jadwal final perlu dibedakan (PP02, dipersempit pada Q1.06).',
+      ep1Note: 'Belum menjawab, tentatif, tersedia pasti, dan komitmen jadwal final perlu dibedakan (PP02, dipersempit di Q1.06).',
       ep2Label: 'Kandidat & skor Q2.02–Q2.03',
       ep2Val: 'Board (17/20) + Protokol',
-      ep2Note: 'Confirmation Protocol (19/20) menjadi aturan pakai; protokol tanpa board tetap alternatif pembanding yang ringan.',
+      ep2Note: 'Confirmation Protocol (19/20) dipakai sebagai aturan kerja; protokol tanpa board tetap menjadi pembanding yang lebih ringan.',
       ep3Label: 'Keputusan bukti Q2.05',
       ep3Val: 'H1 Inconclusive',
-      ep3Note: 'Rekap K1–K3 indikatif (rata-rata 40 dtk vs 75 dtk; ketepatan 3/3 setara), namun butuh validasi tambahan sebelum MVP.',
+      ep3Note: 'Rekap K1–K3 memberi sinyal awal (rata-rata 40 dtk vs 75 dtk; ketepatan 3/3 sama), tetapi masih butuh validasi tambahan sebelum perluasan MVP.',
       ep4Label: 'MVP & evaluasi Q3–Q5',
       ep4Val: 'Conditionally Ready',
-      ep4Note: 'Prototipe Q3.03, Core MVP Q3.04, sprint panel Q3.08, pemeriksaan kesiapan Q3.09, dan EAS Q5.02.',
-      routesEyebrow: 'Eksplorasi Produk Interaktif',
-      routesTitle: 'Prototipe, core MVP, dan sprint perbaikan',
-      routesSub: 'Bandingkan evolusi dari simulasi Q3.03, fungsi inti persisten Q3.04, hingga sprint panel keputusan Q3.08 berdasarkan temuan P01.',
+      ep4Note: 'Prototipe Q3.03, Core MVP Q3.04, perbaikan panel Q3.08, pemeriksaan kesiapan Q3.09, dan EAS Q5.02.',
+      routesEyebrow: 'Ruang Kerja Interaktif',
+      routesTitle: 'Prototipe, core MVP, dan versi sprint',
+      routesSub: 'Coba langsung perubahan dari simulasi Q3.03, fungsi inti Q3.04, sampai perbaikan panel keputusan Q3.08 dari temuan uji P01.',
       cardQ303Pill: 'Q3.03 · Sketch The Future',
-      cardQ303Title: 'First Clickable Prototype — Simulasi Koordinator',
-      cardQ303Body: 'Simulasi interaktif satu alur untuk memeriksa keterbacaan anggota wajib vs opsional, tahapan Confirmation Protocol, pratinjau klarifikasi WhatsApp, dan peninjauan ulang saat respons berubah pasca-final.',
+      cardQ303Title: 'Prototipe Klik: Simulasi Koordinator',
+      cardQ303Body: 'Simulasi satu alur untuk memeriksa tampilan anggota wajib vs opsional, tahapan Confirmation Protocol, pratinjau pesan WhatsApp, dan peninjauan ulang jika jawaban berubah sesudah final.',
       cardQ303RouteLabel: '/q3-03',
       cardQ303OpenBtn: 'Coba Simulasi Q3.03',
       cardQ303CopyBtn: 'Salin tautan',
       cardQ303Copied: 'Tautan disalin',
       cardQ304Pill: 'Q3.04 · Build The Core',
-      cardQ304Title: 'MVP Core Build — Data Baru & Persisten',
-      cardQ304Body: 'Aplikasi fungsi inti yang memproses usulan pertemuan baru, memvalidasi daftar anggota, menyimpan perubahan di localStorage, menghasilkan tautan snapshot lintas perangkat, dan mencatat riwayat protokol.',
+      cardQ304Title: 'Core MVP: Data Baru & Tersimpan Lokal',
+      cardQ304Body: 'Aplikasi fungsi inti untuk membuat usulan pertemuan baru, memvalidasi daftar anggota, menyimpan perubahan di localStorage, berbagi lewat tautan snapshot, dan mencatat riwayat protokol.',
       cardQ304RouteLabel: '/q3-04-core',
       cardQ304OpenBtn: 'Buka Aplikasi Q3.04',
       cardQ304CopyBtn: 'Salin tautan',
       cardQ304Copied: 'Tautan disalin',
       cardQ308Pill: 'Q3.08 · Build The Fix',
-      cardQ308Title: 'MVP Improvement Sprint — Panel Keputusan F1',
-      cardQ308Body: 'Iterasi sprint berdasarkan temuan Q3.06–Q3.07: menyatukan rasio 1/3 wajib pasti, daftar nama penghalang, alasan Final belum tersedia, dan tombol Sementara dalam satu pandangan.',
+      cardQ308Title: 'Sprint Perbaikan: Panel Keputusan F1',
+      cardQ308Body: 'Perbaikan berdasarkan temuan Q3.06 dan Q3.07. Rasio 1/3 wajib pasti, nama yang masih belum pasti, alasan Final terkunci, dan tombol Sementara kini tampil bersamaan.',
       cardQ308RouteLabel: '/q3-08',
       cardQ308OpenBtn: 'Buka Sprint Q3.08',
       cardQ308CopyBtn: 'Salin tautan',
       cardQ308Copied: 'Tautan disalin',
-      visualsEyebrow: 'Artefak Visual Q2–Q3',
-      visualsTitle: 'Peta penalaran, alur pengguna, dan struktur layar',
-      visualsSub: 'Pilih diagram di panel samping atau perbesar kanvas untuk menelusuri alur keputusan, wireframe enam keadaan layar, serta evaluasi bukti eksperimen.',
+      visualsEyebrow: 'Diagram Q2–Q3',
+      visualsTitle: 'Alur keputusan, wireframe, dan peta bukti',
+      visualsSub: 'Pilih diagram di panel samping atau perbesar gambar untuk melihat alur kerja, wireframe enam tampilan, dan ringkasan bukti eksperimen.',
       expandBtn: 'Perbesar',
       svgVectorBtn: 'SVG Vektor',
-      mobileTapZoomHint: 'Ketuk diagram untuk memperbesar & menggeser detail',
+      mobileTapZoomHint: 'Ketuk diagram untuk memperbesar dan menggeser detail',
       fitScreenBtn: 'Pas layar',
       zoomInBtn: 'Perbesar 165%',
-      trailEyebrow: 'Keterlacakan Lintas Tahap & Arsip Karya',
-      trailTitle: 'Jejak pengerjaan proyek & peta kurikulum (Q1.02–Q5)',
-      trailSub: 'Telusuri penemuan masalah, validasi hipotesis, uji pengguna, sprint perbaikan, dan evaluasi akhir. Setiap tahap menampilkan status karya serta tautan portofolio dan brief yang tersedia.',
+      trailEyebrow: 'Arsip Karya per Tahap',
+      trailTitle: 'Jejak pengerjaan proyek (Q1.02–Q5.03)',
+      trailSub: 'Ikuti proses dari penemuan masalah, uji hipotesis, uji pengguna, perbaikan panel, sampai evaluasi akhir. Tiap kartu memuat status kerja beserta tautan portofolio dan brief yang tersedia.',
       filterAll: (n) => `Semua (${n})`,
       filterQ1: (n) => `Q1 · Discover (${n})`,
       filterQ2: (n) => `Q2 · Validate (${n})`,
@@ -698,12 +698,12 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       filterQ5: (n) => `Q5 · Legacy (${n})`,
       stateFilterAll: 'Semua Tahap',
       stateFilterDone: (n) => `Selesai & Aktif (${n})`,
-      stateFilterUpcoming: (n) => `Draf & Rencana (${n})`,
+      stateFilterUpcoming: (n) => `Draf & Peta (${n})`,
       coursePortalBtn: 'Kurikulum SI Capstone',
       telemetrySubmitted: (n) => `${n} Dokumen Notion`,
       telemetryActiveWeb: (n) => `${n} Aplikasi Interaktif`,
-      telemetryUpcoming: (n) => `${n} Tahap dalam Draf atau Rencana`,
-      notionPermNote: 'Portofolio ditautkan ke Notion perkuliahan ITS. Prototipe Q3.03, fungsi inti Q3.04, dan MVP sprint Q3.08 dapat dibuka dari kartu tahapnya.',
+      telemetryUpcoming: (n) => `${n} Tahap dalam Draf atau Peta`,
+      notionPermNote: 'Portofolio ditautkan ke Notion perkuliahan ITS. Prototipe Q3.03, fungsi inti Q3.04, dan versi sprint Q3.08 dapat dibuka langsung dari kartu tahapnya.',
       footerLeft: 'Mohammad Ferdinand Valliandra (5026231159) · SI Capstone Kelas A · Gasal 2026/2027',
       footerRight: 'Decision Readiness Board dengan Confirmation Protocol · Departemen Sistem Informasi ITS.',
       visuals: [
@@ -711,7 +711,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
           id: 'q302-flow',
           tab: 'Q3.02 · User Flow',
           title: 'Diagram Alur Pengguna Bercabang (Q3.02 Experience Design Blueprint)',
-          caption: 'Memisahkan cabang klarifikasi sementara via WhatsApp dari penetapan jadwal final oleh koordinator.',
+          caption: 'Memisahkan jalur klarifikasi Sementara lewat WhatsApp dari penetapan jadwal final oleh koordinator.',
           png: '/assets/Q3.02_User_Flow.png',
           svg: '/assets/Q3.02_User_Flow.svg',
           pngDark: '/assets/Q3.02_User_Flow_dark.png',
@@ -721,7 +721,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
           id: 'q303-wireframe',
           tab: 'Q3.03 · Wireframe 6 Keadaan',
           title: 'Wireframe Enam Keadaan Layar (Q3.03 Sketch The Future)',
-          caption: 'Kerangka awal sebelum diterjemahkan menjadi prototipe interaktif.',
+          caption: 'Susunan layar awal sebelum dibuat menjadi prototipe klik.',
           png: '/assets/Q3.03_Wireframe.png',
           svg: '/assets/Q3.03_Wireframe.svg',
           pngDark: '/assets/Q3.03_Wireframe_dark.png',
@@ -731,7 +731,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
           id: 'q205-decision',
           tab: 'Q2.05 · Bukti & Keputusan',
           title: 'Ringkasan Bukti Eksperimen dan Keputusan (Q2.05 Follow The Signal)',
-          caption: 'Menjelaskan mengapa hasil K1–K3 bersifat indikatif sementara validasi H1 ditetapkan inconclusive.',
+          caption: 'Menjelaskan mengapa hasil K1–K3 masih berupa sinyal awal dan validasi H1 ditetapkan inconclusive.',
           png: '/assets/Q2.05_Ringkasan_Bukti_dan_Keputusan.png',
           svg: '/assets/Q2.05_Ringkasan_Bukti_dan_Keputusan.svg',
           pngDark: '/assets/Q2.05_Ringkasan_Bukti_dan_Keputusan_dark.png',
@@ -741,7 +741,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
           id: 'q206-trail',
           tab: 'Q2.06 · Lean Evidence Trail',
           title: 'Peta Jejak Keputusan Q2.02–Q2.05 (Q2.06 Lean Checkpoint)',
-          caption: 'Menghubungkan alternatif ide, koreksi skor matriks, asumsi berisiko, eksperimen, dan keputusan sebelum MVP.',
+          caption: 'Menghubungkan pilihan solusi, koreksi skor matriks, asumsi berisiko, eksperimen, dan keputusan pra-MVP.',
           png: '/assets/Q2.06_Peta_Jejak_Keputusan.png',
           svg: '/assets/Q2.06_Peta_Jejak_Keputusan.svg',
           pngDark: '/assets/Q2.06_Peta_Jejak_Keputusan_dark.png',
@@ -751,7 +751,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
           id: 'q207-mindshift',
           tab: 'Q2.07 · Mindshift',
           title: 'Peta Perubahan Pemahaman Inovasi (Q2.07 Change Your Mind)',
-          caption: 'Pergeseran dari sekadar merapikan tampilan menuju tuntutan keterlacakan prosedur dan beban pembaruan.',
+          caption: 'Pergeseran dari sekadar merapikan tampilan ke pemeriksaan prosedur bukti dan beban pembaruan status.',
           png: '/assets/Q2.07_Peta_Perubahan_Pemahaman.png',
           svg: '/assets/Q2.07_Peta_Perubahan_Pemahaman.svg',
           pngDark: '/assets/Q2.07_Peta_Perubahan_Pemahaman_dark.png',
@@ -814,11 +814,11 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       },
       final: {
         label: 'Final',
-        caption: 'Schedule deliberately locked by the coordinator with a written decision rationale.'
+        caption: 'Schedule locked by the coordinator with a written reason.'
       },
       needs_review: {
         label: 'Needs re-review',
-        caption: 'A member’s availability changed after finalization. Re-evaluate schedule viability.'
+        caption: 'A member changed their reply after finalization. Check whether the slot still works.'
       }
     },
     protocolSteps: {
@@ -826,8 +826,8 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       s2: 'Provisional · clarify',
       s3: 'Final · locked',
       drift: 'Needs re-review',
-      agencyNote: 'Final decision is deliberately affirmed by the coordinator',
-      persistentNote: 'Persistent localStorage state'
+      agencyNote: 'The coordinator locks the final decision manually',
+      persistentNote: 'Saved in localStorage'
     },
     common: {
       statusDecisionLabel: 'Decision status',
@@ -938,7 +938,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       prevReasonTitle: (at) => `Previous final rationale (${at}):`,
       boardReadyTitle: 'Ready for coordinator review',
       boardReadyCalloutTitle: 'Required responses complete',
-      boardReadyCalloutBody: 'All required members confirmed certainty. Finalization is never automatic—the coordinator must review and record the rationale.',
+      boardReadyCalloutBody: 'All required members confirmed they can attend. Final status is never locked automatically; the coordinator reviews the board and writes a reason.',
       reviewDecisionBtn: 'Review decision',
       boardWaitEyebrowProvisional: 'Awaiting WA replies',
       boardWaitEyebrowInitial: 'Initial check',
@@ -1006,15 +1006,15 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       toastAnnounced: (at) => `Schedule announcement logged in simulation history (${at}).`
     },
     q304: {
-      emptyEyebrow: 'Empty workspace · Start with real data',
+      emptyEyebrow: 'Empty workspace · Start with new data',
       addEyebrow: 'Add new schedule proposal',
       emptyHeading: 'Create your first meeting proposal',
       addHeading: 'Create a new meeting proposal',
-      builderSub: 'Enter meeting details and group members. Inputs are validated and persisted directly in browser localStorage.',
+      builderSub: 'Enter the meeting details and group members. Inputs are checked and saved in your browser’s local storage.',
       fillSampleBtn: 'Quick-fill sample',
       closeBuilderBtn: 'Close form',
-      formErrorHeading: 'Please fix the following form issues:',
-      panel1Title: '1. Meeting time & channel context',
+      formErrorHeading: 'Fix the following form issues:',
+      panel1Title: '1. Meeting time and channel',
       titleLabel: 'Meeting title',
       titlePlaceholder: 'e.g., Team 4 Sprint Review Sync',
       dateLabel: 'Proposed date',
@@ -1022,12 +1022,12 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       tzLabel: 'Time zone',
       modeLabel: 'Format / location',
       modePlaceholder: 'e.g., Online (Google Meet) or Campus Library',
-      ruleHint: 'Core readiness rule: all Required members must be marked Available · certain before locking Final status.',
-      panel2Title: '2. Group roster & initial status',
+      ruleHint: 'Readiness rule: all Required members must be marked Available · certain before Final can be locked.',
+      panel2Title: '2. Group roster and initial status',
       min2Label: 'Min. 2 members',
       memberPlaceholder: (i) => `Member ${i} name`,
       addRowBtn: '+ Add member row',
-      builderFooterHint: 'All inputs are validated before saving to persistent local storage.',
+      builderFooterHint: 'All fields are checked before saving to local storage.',
       submitProposalBtn: 'Save & open readiness board',
       copySnapshotBtn: 'Copy snapshot link',
       snapshotCopied: 'Snapshot link copied',
@@ -1035,8 +1035,8 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       inlineAddPlaceholder: 'Add another member...',
       inlineAddBtn: '+ Add',
       clearAllBtn: 'Clear all local data',
-      footerNote: 'Q3.04 Core MVP Build · New proposals are processed dynamically and persisted in browser localStorage with zero external credentials.',
-      footerNoteSprint: 'Q3.08 Improvement Sprint · Updated decision panel surfaces readiness summary, blocking names, and Provisional action together; state persists in localStorage.',
+      footerNote: 'Q3.04 Core MVP · New proposals are validated and saved in browser localStorage with no login or external server.',
+      footerNoteSprint: 'Q3.08 Improvement Sprint · Updated decision panel shows readiness status, blocking names, and the Provisional action together; state saves in localStorage.',
       sampleTitle: 'Team Sprint Backlog Sync',
       sampleMode: 'Online (Google Meet)',
       savedProposalEyebrow: (at) => `Saved schedule proposal · Updated ${at}`,
@@ -1044,86 +1044,86 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       formatValidationError: (err) => {
         switch (err.code) {
           case 'title_short':
-            return 'Meeting title is required (minimum 3 non-space characters).';
+            return 'Enter a meeting title (at least 3 non-space characters).';
           case 'date_invalid':
-            return 'Please select a valid proposed date.';
+            return 'Select a proposed date.';
           case 'time_invalid':
-            return 'Please enter a valid start time.';
+            return 'Enter a start time.';
           case 'min_members':
             return 'Enter at least 2 group members with non-empty names.';
           case 'duplicate_names':
-            return `Duplicate member name(s) found (${err.names.join(', ')}). Use distinct names to avoid status confusion.`;
+            return `Duplicate member name(s) found (${err.names.join(', ')}). Use distinct names so statuses do not get mixed up.`;
           case 'no_required_member':
-            return 'Mark at least 1 member as Required so decision readiness can be evaluated.';
+            return 'Mark at least 1 member as Required so decision readiness can be calculated.';
         }
       },
-      toastCreated: (t) => `Proposal "${t}" saved and evaluated.`,
+      toastCreated: (t) => `Proposal "${t}" saved and ready to review.`,
       toastDeleted: (t) => `Proposal "${t}" removed from local storage.`,
-      toastCleared: 'All local proposal data has been cleared.',
+      toastCleared: 'All local proposal data cleared.',
       toastSnapshotLoaded: (t) => `Proposal "${t}" imported from snapshot link and saved locally.`,
       toastSnapshotInvalid: 'Snapshot link is invalid or truncated.',
-      toastInlineNameEmpty: 'Enter a member name before adding to the roster.',
-      toastInlineDupe: (n) => `Member "${n}" already exists in this proposal.`,
+      toastInlineNameEmpty: 'Enter a member name before adding it.',
+      toastInlineDupe: (n) => `Member "${n}" is already in this proposal.`,
       toastInlineAdded: (n) => `Member "${n}" added and saved.`,
-      toastMinOneRequired: 'Cannot change role: at least 1 Required member must remain on the proposal.'
+      toastMinOneRequired: 'Cannot change role: at least 1 Required member must stay on the proposal.'
     },
     hub: {
       eyebrow: 'SI Capstone: Digital Innovation for Real-World Impact · Fall 2026/2027',
-      heroTitle: 'From scattered chat replies to explainable group scheduling decisions.',
-      heroLead: 'Research documentation and interactive product exploring how student groups coordinate meeting schedules over WhatsApp—unifying availability, certainty levels, required attendance, and decision rationale on one readiness board.',
+      heroTitle: 'From scattered group chats to scheduling decisions you can explain.',
+      heroLead: 'Research notes and interactive builds on how student groups set meeting times over WhatsApp. One board tracks reply status, certainty, required attendance, and the reason behind each decision.',
       authorChipLabel: 'Author:',
       workModeChip: 'Q1.02 with M. Faiz Roihan · Individual from Q1.03 onward',
-      questionLabel: 'Core research question',
+      questionLabel: 'Main project question',
       questionQuote: '“When are member responses sufficient to commit to an actionable group meeting schedule?”',
       candidateSummaryLabel: 'Solution candidate:',
-      candidateSummaryBody: 'Decision Readiness Board with Confirmation Protocol — unifying response status, certainty level, required-attendance priority, coordinator rationale, and change history while keeping WhatsApp for discussion and announcements.',
-      ep1Label: 'Q1 key insight',
+      candidateSummaryBody: 'Decision Readiness Board with Confirmation Protocol brings together reply status, certainty level, required attendance, coordinator rationale, and change history while keeping WhatsApp for discussion and announcements.',
+      ep1Label: 'Q1 core finding',
       ep1Val: 'Available ≠ Committed',
-      ep1Note: 'Non-response, tentative replies, confirmed availability, and final commitment must be distinguished (PP02, narrowed in Q1.06).',
+      ep1Note: 'No reply, tentative replies, confirmed availability, and final commitment need to stay separate (PP02, narrowed in Q1.06).',
       ep2Label: 'Q2.02–Q2.03 candidate & score',
       ep2Val: 'Board (17/20) + Protocol',
-      ep2Note: 'Confirmation Protocol (19/20) serves as the operating rule; protocol-only remains a lightweight baseline comparator.',
+      ep2Note: 'Confirmation Protocol (19/20) serves as the operating rule; protocol-only remains a lighter baseline to compare against.',
       ep3Label: 'Q2.05 evidence verdict',
       ep3Val: 'H1 Inconclusive',
-      ep3Note: 'K1–K3 scenario reading times were indicative (avg. 40s vs 75s; equal 3/3 accuracy), requiring further validation before full MVP.',
+      ep3Note: 'K1–K3 reading times gave an early signal (avg. 40s vs 75s; equal 3/3 accuracy), but further validation is still needed before expanding the MVP.',
       ep4Label: 'MVP & Q3–Q5 evaluation',
       ep4Val: 'Conditionally Ready',
       ep4Note: 'Q3.03 prototype, Q3.04 core MVP, Q3.08 panel sprint, Q3.09 readiness check, and Q5.02 final exam.',
-      routesEyebrow: 'Interactive Product Workspaces',
-      routesTitle: 'Clickable prototype, core MVP, and sprint build',
-      routesSub: 'Compare the progression from the Q3.03 simulation and Q3.04 persistent core to the Q3.08 decision-panel sprint driven by P01 findings.',
+      routesEyebrow: 'Interactive Workspaces',
+      routesTitle: 'Prototype, core MVP, and sprint build',
+      routesSub: 'Compare how the board evolved from the Q3.03 simulation and Q3.04 local-storage core to the Q3.08 panel update based on P01 feedback.',
       cardQ303Pill: 'Q3.03 · Sketch The Future',
-      cardQ303Title: 'First Clickable Prototype — Coordinator Simulation',
-      cardQ303Body: 'Interactive single-flow simulation examining required vs optional member grouping, Confirmation Protocol stages, simulated WhatsApp drafts, and post-final drift detection.',
+      cardQ303Title: 'Clickable Prototype: Coordinator Simulation',
+      cardQ303Body: 'Single-flow simulation testing required vs optional grouping, Confirmation Protocol stages, simulated WhatsApp drafts, and re-review when replies change after Final.',
       cardQ303RouteLabel: '/q3-03',
       cardQ303OpenBtn: 'Try Q3.03 Simulation',
       cardQ303CopyBtn: 'Copy link',
       cardQ303Copied: 'Link copied',
       cardQ304Pill: 'Q3.04 · Build The Core',
-      cardQ304Title: 'MVP Core Build — Live & Persistent',
-      cardQ304Body: 'Working core application that validates brand-new meeting proposals, persists state in localStorage, generates shareable URL snapshots, and tracks the full protocol lifecycle.',
+      cardQ304Title: 'Core MVP: New Proposals & Local Storage',
+      cardQ304Body: 'Working core app that checks new meeting proposals, saves state in localStorage, creates shareable URL snapshots, and logs protocol changes.',
       cardQ304RouteLabel: '/q3-04-core',
       cardQ304OpenBtn: 'Open Q3.04 Core App',
       cardQ304CopyBtn: 'Copy link',
       cardQ304Copied: 'Link copied',
       cardQ308Pill: 'Q3.08 · Build The Fix',
-      cardQ308Title: 'MVP Improvement Sprint — F1 Decision Panel',
-      cardQ308Body: 'Focused iteration from Q3.06–Q3.07 friction analysis: surfaces the readiness ratio, blocking names, why Final is locked, and the Provisional action in one view.',
+      cardQ308Title: 'Improvement Sprint: F1 Decision Panel',
+      cardQ308Body: 'Update driven by Q3.06 and Q3.07 findings. Readiness status, blocking names, why Final is locked, and the Provisional action now appear together.',
       cardQ308RouteLabel: '/q3-08',
       cardQ308OpenBtn: 'Open Q3.08 Sprint',
       cardQ308CopyBtn: 'Copy link',
       cardQ308Copied: 'Link copied',
-      visualsEyebrow: 'Q2–Q3 Visual Artifacts',
-      visualsTitle: 'Reasoning maps, user flow, and screen wireframes',
-      visualsSub: 'Select a blueprint on the side rail or expand the canvas to inspect decision flows, six-state screen wireframes, and experiment evidence.',
+      visualsEyebrow: 'Q2–Q3 Diagrams',
+      visualsTitle: 'Decision flow, wireframes, and evidence maps',
+      visualsSub: 'Pick a diagram on the side rail or zoom in to inspect the user flow, six-state wireframes, and experiment summary.',
       expandBtn: 'Expand',
       svgVectorBtn: 'Vector SVG',
-      mobileTapZoomHint: 'Tap diagram to zoom & pan details',
+      mobileTapZoomHint: 'Tap diagram to zoom and pan details',
       fitScreenBtn: 'Fit screen',
       zoomInBtn: 'Zoom 165%',
-      trailEyebrow: 'Cross-Phase Traceability & Artifacts',
-      trailTitle: 'Project evidence trail & curriculum roadmap (Q1.02–Q5)',
-      trailSub: 'Follow problem discovery, hypothesis validation, user testing, the improvement sprint, and the final evaluation. Each stage shows its progress and links to the available portfolio and brief.',
+      trailEyebrow: 'Work Archive by Stage',
+      trailTitle: 'Project evidence trail (Q1.02–Q5.03)',
+      trailSub: 'Follow problem discovery, hypothesis testing, user testing, the panel sprint, and final evaluation. Each card lists current progress along with the portfolio and brief links.',
       filterAll: (n) => `All (${n})`,
       filterQ1: (n) => `Q1 · Discover (${n})`,
       filterQ2: (n) => `Q2 · Validate (${n})`,
@@ -1136,7 +1136,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       telemetrySubmitted: (n) => `${n} Notion Documents`,
       telemetryActiveWeb: (n) => `${n} Interactive Apps`,
       telemetryUpcoming: (n) => `${n} Draft or Planned Stages`,
-      notionPermNote: 'Portfolios link to the ITS Notion course workspace. Open the Q3.03 prototype, Q3.04 core app, and Q3.08 sprint MVP from their stage cards.',
+      notionPermNote: 'Portfolios link to the ITS Notion course workspace. Open the Q3.03 prototype, Q3.04 core app, and Q3.08 sprint build from their stage cards.',
       footerLeft: 'Mohammad Ferdinand Valliandra (5026231159) · SI Capstone Class A · Fall 2026/2027',
       footerRight: 'Decision Readiness Board with Confirmation Protocol · Information Systems Department, ITS.',
       visuals: [
@@ -1144,7 +1144,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
           id: 'q302-flow',
           tab: 'Q3.02 · User Flow',
           title: 'Branching Coordinator User Flow (Q3.02 Experience Design Blueprint)',
-          caption: 'Separates provisional WhatsApp clarification loops from deliberate coordinator finalization.',
+          caption: 'Separates Provisional WhatsApp clarification loops from coordinator finalization.',
           png: '/assets/Q3.02_User_Flow.png',
           svg: '/assets/Q3.02_User_Flow.svg',
           pngDark: '/assets/Q3.02_User_Flow_dark.png',
@@ -1154,7 +1154,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
           id: 'q303-wireframe',
           tab: 'Q3.03 · 6-State Wireframe',
           title: 'Six-State Screen Wireframe (Q3.03 Sketch The Future)',
-          caption: 'Structural layout skeleton prior to visual and interactive implementation.',
+          caption: 'Early layout structure before building the interactive prototype.',
           png: '/assets/Q3.03_Wireframe.png',
           svg: '/assets/Q3.03_Wireframe.svg',
           pngDark: '/assets/Q3.03_Wireframe_dark.png',
@@ -1164,7 +1164,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
           id: 'q205-decision',
           tab: 'Q2.05 · Evidence & Decision',
           title: 'Experiment Evidence & Pre-MVP Decision Summary (Q2.05 Follow The Signal)',
-          caption: 'Illustrates why K1–K3 reading-time gains were indicative while H1 validation remained inconclusive.',
+          caption: 'Shows why K1–K3 reading times gave only an early signal while H1 stayed inconclusive.',
           png: '/assets/Q2.05_Ringkasan_Bukti_dan_Keputusan.png',
           svg: '/assets/Q2.05_Ringkasan_Bukti_dan_Keputusan.svg',
           pngDark: '/assets/Q2.05_Ringkasan_Bukti_dan_Keputusan_dark.png',
@@ -1174,7 +1174,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
           id: 'q206-trail',
           tab: 'Q2.06 · Lean Evidence Trail',
           title: 'Decision Reasoning Trail Q2.02–Q2.05 (Q2.06 Lean Checkpoint)',
-          caption: 'Connects solution alternatives, open matrix score correction, riskiest assumptions, and pre-MVP decision.',
+          caption: 'Links solution options, the matrix score correction, top assumptions, and the pre-MVP decision.',
           png: '/assets/Q2.06_Peta_Jejak_Keputusan.png',
           svg: '/assets/Q2.06_Peta_Jejak_Keputusan.svg',
           pngDark: '/assets/Q2.06_Peta_Jejak_Keputusan_dark.png',
@@ -1184,7 +1184,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
           id: 'q207-mindshift',
           tab: 'Q2.07 · Mindshift',
           title: 'Innovation Mindshift Map (Q2.07 Change Your Mind)',
-          caption: 'Shift from assuming structured visuals automatically help toward demanding procedural traceability and update-cost testing.',
+          caption: 'Shift from assuming a tidy layout helps toward checking test logs and update effort.',
           png: '/assets/Q2.07_Peta_Perubahan_Pemahaman.png',
           svg: '/assets/Q2.07_Peta_Perubahan_Pemahaman.svg',
           pngDark: '/assets/Q2.07_Peta_Perubahan_Pemahaman_dark.png',

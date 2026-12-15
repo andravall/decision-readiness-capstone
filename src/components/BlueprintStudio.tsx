@@ -36,114 +36,114 @@ const BLUEPRINT_DETAILS: Record<Locale, BlueprintMeta[]> = {
   id: [
     {
       code: 'SHEET 01 · Q3.02',
-      phaseTag: 'Blueprint Alur',
-      metricLabel: 'Percabangan Utama',
+      phaseTag: 'Alur Pengguna',
+      metricLabel: 'Cabang Utama',
       metricValue: '3 Jalur Keputusan',
       highlights: [
-        'Memisahkan jalur klarifikasi Sementara ke WhatsApp saat respons wajib belum utuh',
-        'Menuntut penulisan alasan sadar koordinator sebelum mengunci status Final',
-        'Membuka jalur Tinjau Ulang otomatis bila respons berubah sesudah Final'
+        'Memisahkan jalur klarifikasi Sementara lewat WhatsApp ketika anggota wajib belum lengkap',
+        'Mewajibkan koordinator menuliskan alasan sebelum menetapkan jadwal Final',
+        'Mengalihkan status ke Perlu Tinjau Ulang jika ada jawaban berubah sesudah Final'
       ]
     },
     {
       code: 'SHEET 02 · Q3.03',
-      phaseTag: 'Arsitektur Layar',
-      metricLabel: 'Cakupan Antarmuka',
-      metricValue: '6 Keadaan Layar',
+      phaseTag: 'Susunan Layar',
+      metricLabel: 'Jumlah Keadaan',
+      metricValue: '6 Tampilan Layar',
       highlights: [
-        'Memetakan transisi papan utama, form pembaruan respons, dan panel tinjauan keputusan',
-        'Menyediakan pratinjau draf pesan klarifikasi maupun pengumuman jadwal final',
-        'Menjaga struktur informasi konsisten dari sketsa awal ke prototipe interaktif'
+        'Menunjukkan perpindahan dari papan utama ke form ubah respons dan panel tinjau keputusan',
+        'Menyertakan pratinjau pesan klarifikasi dan pesan pengumuman jadwal final',
+        'Menjaga letak informasi tetap sama dari sketsa awal sampai prototipe klik'
       ]
     },
     {
       code: 'SHEET 03 · Q2.05',
-      phaseTag: 'Evaluasi Eksperimen',
-      metricLabel: 'Durasi Baca Rata-Rata',
+      phaseTag: 'Hasil Eksperimen',
+      metricLabel: 'Rata-Rata Waktu Baca',
       metricValue: '40 dtk vs 75 dtk',
       highlights: [
-        'Ketepatan identifikasi status pada skenario K1–K3 setara (3/3 benar di chat & board)',
-        'Selisih rata-rata 35 detik mendukung kemudahan baca skenario secara indikatif',
-        'Verdict H1 ditetapkan Inconclusive karena bukti prosedur asal seri K belum lengkap'
+        'Ketepatan menjawab skenario K1–K3 sama pada kedua kondisi (3/3 benar di chat dan board)',
+        'Selisih rata-rata 35 detik memberi sinyal awal bahwa board lebih cepat dibaca',
+        'Status H1 tetap Inconclusive karena catatan prosedur mentah seri K belum lengkap'
       ]
     },
     {
       code: 'SHEET 04 · Q2.06',
-      phaseTag: 'Jejak Penalaran',
-      metricLabel: 'Rantai Bukti',
-      metricValue: '6 Simpul Kausal',
+      phaseTag: 'Alur Keputusan',
+      metricLabel: 'Rangkaian Bukti',
+      metricValue: '6 Tahap Keputusan',
       highlights: [
-        'Menghubungkan penyempitan masalah Q1 dengan 6 alternatif solusi pada Q2.02',
-        'Mencatat koreksi terbuka skor matriks awal: Board 17/20 vs Protokol 19/20',
-        'Menjelaskan dasar keputusan validasi tambahan sebelum perluasan fitur MVP'
+        'Menghubungkan penyempitan masalah Q1 dengan 6 pilihan solusi pada Q2.02',
+        'Mencatat koreksi skor matriks awal: Board 17/20, sedangkan Protokol 19/20',
+        'Menjelaskan alasan perlunya validasi tambahan sebelum menambah fitur MVP'
       ]
     },
     {
       code: 'SHEET 05 · Q2.07',
-      phaseTag: 'Refleksi Inovasi',
-      metricLabel: 'Transformasi Lensa',
-      metricValue: '3 Fase Pemahaman',
+      phaseTag: 'Refleksi Validasi',
+      metricLabel: 'Perubahan Pandangan',
+      metricValue: '3 Tahap Refleksi',
       highlights: [
-        'Bergeser dari asumsi bahwa tampilan rapi otomatis menyelesaikan masalah koordinasi',
-        'Membedakan opini responden (R1–R3) dari pengukuran perilaku komparatif (K1–K3)',
-        'Menimbang manfaat kemudahan baca board terhadap beban pembaruan status manual (H3)'
+        'Mengubah dugaan awal bahwa tampilan rapi pasti menyelesaikan masalah jadwal',
+        'Memisahkan pendapat awal peserta (R1–R3) dari uji banding skenario (K1–K3)',
+        'Menimbang kecepatan membaca board terhadap usaha memperbarui status secara manual (H3)'
       ]
     }
   ],
   en: [
     {
       code: 'SHEET 01 · Q3.02',
-      phaseTag: 'Flow Blueprint',
-      metricLabel: 'Core Branches',
+      phaseTag: 'User Flow',
+      metricLabel: 'Main Branches',
       metricValue: '3 Decision Paths',
       highlights: [
-        'Separates Provisional WhatsApp follow-up loops when required responses are incomplete',
-        'Requires deliberate written coordinator rationale before locking Final status',
-        'Triggers automatic Needs Re-review state if any member changes status post-final'
+        'Splits out Provisional WhatsApp follow-up when required replies are still missing',
+        'Requires a written reason from the coordinator before locking Final status',
+        'Switches to Needs Re-review if any reply changes after finalization'
       ]
     },
     {
       code: 'SHEET 02 · Q3.03',
-      phaseTag: 'Screen Structure',
+      phaseTag: 'Screen Layout',
       metricLabel: 'Interface States',
       metricValue: '6 Screen States',
       highlights: [
-        'Maps transitions across main readiness board, member response form, and review gate',
-        'Includes dedicated preview states for WhatsApp clarification and final announcement',
-        'Preserves strict information hierarchy from low-fi skeleton to live interactive UI'
+        'Maps the flow from the main board to the response form and decision review panel',
+        'Includes previews for both WhatsApp clarification and final announcement messages',
+        'Keeps the layout consistent from early wireframes to the clickable prototype'
       ]
     },
     {
       code: 'SHEET 03 · Q2.05',
-      phaseTag: 'Experiment Audit',
+      phaseTag: 'Experiment Review',
       metricLabel: 'Mean Reading Time',
       metricValue: '40s vs 75s',
       highlights: [
-        'Equal 3/3 scenario accuracy across both chat summary and board conditions (K1–K3)',
-        '35-second mean difference provides indicative support for faster status scanning',
-        'H1 verdict held Inconclusive due to incomplete raw procedural logs in series K'
+        'Accuracy across K1–K3 was identical in both conditions (3/3 right on chat and board)',
+        'The 35-second mean difference gives an early signal that the board is faster to scan',
+        'H1 stays Inconclusive because raw logs from series K were incomplete'
       ]
     },
     {
       code: 'SHEET 04 · Q2.06',
-      phaseTag: 'Reasoning Trail',
-      metricLabel: 'Evidence Chain',
-      metricValue: '6 Causal Nodes',
+      phaseTag: 'Decision Trail',
+      metricLabel: 'Evidence Steps',
+      metricValue: '6 Decision Steps',
       highlights: [
-        'Traces narrowed Q1 pain through six solution alternatives evaluated in Q2.02',
-        'Documents open matrix score correction: Board 17/20 vs Protocol 19/20',
-        'Anchors the decision to conduct targeted validation prior to full MVP expansion'
+        'Links the narrowed Q1 problem to the six solution options weighed in Q2.02',
+        'Records the matrix score correction: Board 17/20 vs Protocol 19/20',
+        'Explains why more validation came before expanding MVP features'
       ]
     },
     {
       code: 'SHEET 05 · Q2.07',
       phaseTag: 'Mindshift Map',
-      metricLabel: 'Lens Evolution',
-      metricValue: '3 Inquiry Phases',
+      metricLabel: 'Thinking Shift',
+      metricValue: '3 Reflection Stages',
       highlights: [
-        'Moves past assuming clean visual structure automatically solves group coordination',
-        'Separates exploratory opinions (R1–R3) from comparative task timing (K1–K3)',
-        'Balances board reading speed against manual status-update effort (H3)'
+        'Moves away from assuming a tidy layout automatically solves group scheduling',
+        'Separates concept opinions (R1–R3) from timed comparison tasks (K1–K3)',
+        'Weighs faster reading on the board against manual status-update effort (H3)'
       ]
     }
   ]

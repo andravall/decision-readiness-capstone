@@ -30,8 +30,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Terkumpul · Notion",
       tone: "good",
       completed: true,
-      summary: "Mengumpulkan 10 sinyal masalah nyata bersama Muhammad Faiz Roihan (Faiz S01–S05; saya S06–S10). Sinyal S07 mengenai koordinasi waktu pertemuan kelompok yang berulang di WhatsApp dipilih sebagai prioritas utama untuk ditelusuri.",
-      boundary: "Batas bukti: skor dan estimasi durasi pada tahap ini masih berupa penyaringan awal, belum membuktikan kebutuhan aplikasi baru.",
+      summary: "Saya dan Muhammad Faiz Roihan mencatat 10 sinyal masalah sehari-hari (Faiz S01–S05; saya S06–S10). Sinyal S07 tentang koordinasi jadwal kelompok yang berulang di WhatsApp dipilih untuk ditelusuri lebih lanjut.",
+      boundary: "Skor dan perkiraan waktu di tahap ini hanya penyaringan awal, bukan bukti bahwa pengguna membutuhkan aplikasi baru.",
       links: [
         {
           label: "Pengumpulan Notion",
@@ -54,8 +54,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Terkumpul · Notion",
       tone: "good",
       completed: true,
-      summary: "Mengamati langsung P01 mengoordinasikan rapat kelompok melalui WhatsApp di Warkop Idola Keputih pada 17 September 2026 (pesan awal 20.55, rangkuman/kompromi 20.58, pengumuman 21.00, konfirmasi lengkap 21.51). Mulai Q1.03 proyek saya kerjakan secara individu.",
-      boundary: "Batas bukti: satu kejadian observasi dengan keterlibatan saya menyiapkan kerangka pesan; jeda 51 menit pasca-pengumuman tidak diklaim sebagai waktu produktif yang hilang.",
+      summary: "Mengamati langsung P01 mengatur rapat kelompok lewat WhatsApp di Warkop Idola Keputih pada 17 September 2026 (pesan awal 20.55, rangkuman/kompromi 20.58, pengumuman 21.00, konfirmasi lengkap 21.51). Mulai Q1.03 proyek ini saya kerjakan sendiri.",
+      boundary: "Pengamatan berasal dari satu kejadian ketika saya juga menjadi anggota grup dan ikut menyiapkan kerangka pesan. Jeda 51 menit sesudah pengumuman tidak dihitung sebagai waktu kerja yang hilang.",
       links: [
         {
           label: "Pengumpulan Notion",
@@ -78,8 +78,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Terkumpul · Notion",
       tone: "good",
       completed: true,
-      summary: "Wawancara tatap muka pada 24 September 2026 bersama P01 & P03 (koordinator) serta P02 (anggota). Menemukan pergeseran kunci: menyatakan \"bisa/tersedia\" di chat atau polling belum tentu berarti berkomitmen hadir pada jadwal final.",
-      boundary: "Batas bukti: analisis bertumpu pada catatan wawancara yang dikonfirmasi peserta tanpa rekaman transkrip verbatim.",
+      summary: "Wawancara tatap muka pada 24 September 2026 dengan P01 dan P03 (koordinator) serta P02 (anggota). Temuan utamanya: membalas \"bisa/tersedia\" di chat atau polling belum tentu berarti sepakat hadir pada jadwal final.",
+      boundary: "Analisis didasarkan pada catatan wawancara yang dikonfirmasi peserta tanpa rekaman audio verbatim.",
       links: [
         {
           label: "Pengumpulan Notion",
@@ -102,8 +102,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Terkumpul · Notion",
       tone: "good",
       completed: true,
-      summary: "Menyintesis temuan observasi dan wawancara ke dalam peta afinitas, persona komposit Raka, empathy map, serta customer journey. Menetapkan PP02 (kelengkapan dan tingkat kepastian respons yang belum terlihat bersama) sebagai critical pain.",
-      boundary: "Batas bukti: Raka adalah persona komposit sintesis, bukan partisipan baru; klaim dampak awal dibaca bersama penyempitan pada Q1.06.",
+      summary: "Mengelompokkan temuan observasi dan wawancara ke dalam peta afinitas, persona Raka, empathy map, dan customer journey. PP02 (kelengkapan dan tingkat kepastian jawaban belum terlihat bersama) dipilih sebagai critical pain.",
+      boundary: "Raka adalah persona gabungan dari hasil riset, bukan peserta baru. Klaim dampak awal dibatasi lagi pada Q1.06.",
       links: [
         {
           label: "Pengumpulan Notion",
@@ -126,8 +126,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Terkumpul · Notion",
       tone: "good",
       completed: true,
-      summary: "Menguji ketahanan rumusan masalah lewat triangulasi bukti, penelusuran sebab terbatas, pemetaan pemangku kepentingan, dan bukti pembanding P02. Memilih keputusan Refine untuk mempersempit masalah ke pembacaan kecukupan respons dan alasan keputusan koordinator.",
-      boundary: "Batas bukti: cerita lanjutan P02 menunjukkan keterlambatan mulai rapat 15–30 menit berkaitan dengan perjalanan/kegiatan sebelumnya, bukan semata menunggu konfirmasi chat.",
+      summary: "Memeriksa ulang rumusan masalah lewat triangulasi bukti, 5 Whys terbatas, pemetaan pihak terkait, dan cerita pembanding dari P02. Saya memilih keputusan Refine untuk fokus pada cara koordinator menilai kecukupan respons dan menjelaskan alasan keputusan.",
+      boundary: "Cerita lanjutan P02 menunjukkan rapat yang mulai mundur 15–30 menit disebabkan perjalanan dan kegiatan lain, bukan semata menunggu balasan chat.",
       links: [
         {
           label: "Pengumpulan Notion",
@@ -150,8 +150,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Terkumpul · Notion",
       tone: "good",
       completed: true,
-      summary: "Menyusun presentasi lima menit berbasis bukti manusia dan keterbatasan data (tanpa melompat menawarkan fitur aplikasi), dilengkapi deck 8 slide, problem evidence brief, rekaman video, serta catatan Scroll individu.",
-      boundary: "Batas arsip: formulir PDF Q&A, peer assessment, dan revision sheet tersedia sebagai berkas pendamping; kelengkapan isi feedback eksternal tidak diklaim melampaui arsip.",
+      summary: "Menyusun presentasi lima menit tentang masalah pengguna dan batas datanya tanpa dulu menawarkan fitur aplikasi, disertai deck 8 slide, problem evidence brief, video pitch, dan catatan Scroll.",
+      boundary: "Formulir PDF Q&A, peer assessment, dan revision sheet tersedia di arsip, tetapi masukan eksternal tidak diklaim di luar catatan yang ada.",
       links: [
         {
           label: "Pengumpulan Notion",
@@ -174,8 +174,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Terkumpul · Notion",
       tone: "good",
       completed: true,
-      summary: "Mendokumentasikan perubahan cara pandang individual berbasis jejak artefak Q1.02–Q1.07: bergeser dari asumsi \"mencari slot waktu kosong\" menjadi persoalan ambang kecukupan dan kepastian komitmen jadwal.",
-      boundary: "Batas bukti: refleksi individual atas artefak nyata yang dikerjakan sendiri tanpa mengarang dialog review eksternal.",
+      summary: "Mencatat perubahan cara pandang dari artefak Q1.02–Q1.07: dari anggapan bahwa masalahnya sekadar mencari waktu kosong menjadi soal ambang kecukupan dan kepastian komitmen jadwal.",
+      boundary: "Refleksi disusun dari artefak Q1 yang benar-benar dikerjakan tanpa menambah cerita review dari luar.",
       links: [
         {
           label: "Pengumpulan Notion",
@@ -198,8 +198,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Terkumpul · Notion",
       tone: "good",
       completed: true,
-      summary: "Membandingkan enam alternatif solusi terhadap masalah koordinasi jadwal kelompok (mulai dari protokol pesan terstruktur hingga papan kesiapan keputusan) beserta analisis manfaat, risiko, dan asumsi tiap opsi.",
-      boundary: "Koreksi terbuka pada tahap lanjut: jumlah skor matriks awal Decision Readiness Board adalah 17/20 (bukan 20/20), sedangkan Confirmation Protocol 19/20.",
+      summary: "Membandingkan enam pilihan solusi untuk koordinasi jadwal di WhatsApp, dari protokol pesan ringan sampai papan kesiapan keputusan, beserta manfaat, risiko, dan asumsi masing-masing.",
+      boundary: "Koreksi skor pada tahap berikutnya: total skor matriks awal Decision Readiness Board adalah 17/20 (bukan 20/20), sedangkan Confirmation Protocol 19/20.",
       links: [
         {
           label: "Pengumpulan Notion",
@@ -222,8 +222,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Terkumpul · Notion",
       tone: "good",
       completed: true,
-      summary: "Menetapkan Decision Readiness Board sebagai kandidat utama dengan Confirmation Protocol sebagai aturan penggunaan. Merumuskan dua syarat ambang hipotesis H1/A3 terhadap rangkuman chat berinformasi setara sebelum eksperimen dijalankan.",
-      boundary: "Batas status: kanvas nilai dan skor prioritas risiko merupakan rancangan taruhan uji, bukan bukti validasi pengguna.",
+      summary: "Memilih Decision Readiness Board dengan Confirmation Protocol sebagai aturan pakainya. Dua syarat kelulusan hipotesis H1/A3 terhadap rangkuman chat setara ditetapkan sebelum pengujian dimulai.",
+      boundary: "Kanvas nilai dan urutan risiko di tahap ini masih berupa rencana uji, belum bukti manfaat bagi pengguna.",
       links: [
         {
           label: "Pengumpulan Notion",
@@ -246,8 +246,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Terkumpul · Notion",
       tone: "good",
       completed: true,
-      summary: "Melaksanakan eksplorasi awal R1–R3 melalui 8 pertanyaan WhatsApp serta perbandingan skenario C/D pada K1–K3: ketepatan jawaban sama (3/3 benar pada chat maupun board) dengan durasi rata-rata terlapor 75 detik pada chat vs 40 detik pada board.",
-      boundary: "Batas bukti: R1–R3 dan K1–K3 tidak otomatis berjumlah enam orang unik; bukti stopwatch mentah, pesan asli, dan kontrol urutan seri K belum terdokumentasi penuh.",
+      summary: "Menjalankan eksplorasi R1–R3 lewat 8 pertanyaan WhatsApp serta perbandingan skenario C dan D pada K1–K3. Ketepatan jawaban sama (3/3 benar di chat dan board) dengan rata-rata waktu terlapor 75 detik di chat dan 40 detik di board.",
+      boundary: "R1–R3 dan K1–K3 tidak otomatis terdiri dari enam orang berbeda. Bukti stopwatch mentah, pesan asli, dan kontrol urutan pada seri K belum lengkap.",
       links: [
         {
           label: "Pengumpulan Notion",
@@ -270,8 +270,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Terkumpul · H1 Inconclusive",
       tone: "warn",
       completed: true,
-      summary: "Menilai hasil Q2.04 secara ketat terhadap syarat ambang Q2.03: data mendukung H1 secara indikatif, namun validasi memadai ditetapkan Inconclusive sehingga diputuskan validasi tambahan sebelum perluasan MVP.",
-      boundary: "Komitmen metodologis: verdict H1 Inconclusive dipertahankan hingga pengujian ulang berinstrumen lengkap dan uji beban pembaruan (H3) terlaksana.",
+      summary: "Membandingkan hasil Q2.04 dengan syarat ambang Q2.03. Datanya memberi sinyal awal bagi H1, tetapi validasi ditetapkan Inconclusive sehingga diputuskan validasi tambahan sebelum memperluas MVP.",
+      boundary: "Status H1 Inconclusive tetap berlaku sampai pengujian ulang dengan pencatatan lengkap dan uji beban pembaruan status (H3) dilakukan.",
       links: [
         {
           label: "Pengumpulan Notion",
@@ -299,8 +299,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Terkumpul · Notion",
       tone: "good",
       completed: true,
-      summary: "Menyusun peta jejak penalaran dari masalah tersempit Q1, koreksi skor alternatif Q2.02, taruhan hipotesis Q2.03, pemisahan bukti R dan K pada Q2.04, hingga keputusan validasi tambahan Q2.05.",
-      boundary: "Batas cakupan: merupakan sintesis keterlacakan proyek sendiri (Part B), bukan klaim penyelesaian studi kasus baru terpisah dari pengampu.",
+      summary: "Menyusun peta alur keputusan dari masalah yang dipersempit di Q1, koreksi skor Q2.02, taruhan hipotesis Q2.03, pemisahan data R dan K di Q2.04, sampai keputusan validasi tambahan pada Q2.05.",
+      boundary: "Isi halaman ini adalah rangkuman proyek sendiri (Part B), bukan pengganti studi kasus baru terpisah dari pengampu.",
       links: [
         {
           label: "Pengumpulan Notion",
@@ -328,8 +328,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Terkumpul · Notion",
       tone: "good",
       completed: true,
-      summary: "Merefleksikan pergeseran dari keyakinan awal bahwa \"tampilan rapi pasti membantu\" menuju kesadaran bahwa angka durasi positif tidak menggantikan keterlacakan prosedur serta pengujian biaya pembaruan status (H3).",
-      boundary: "Batas bukti: refleksi kritis atas data Q2.02–Q2.06 tanpa menambah klaim pengujian lapangan baru.",
+      summary: "Merefleksikan perubahan dari anggapan awal bahwa \"tampilan rapi pasti membantu\" ke pemahaman bahwa angka waktu yang lebih cepat tetap membutuhkan bukti prosedur yang jelas serta uji usaha pembaruan status (H3).",
+      boundary: "Refleksi disusun dari catatan Q2.02–Q2.06 tanpa menambah data uji lapangan baru.",
       links: [
         {
           label: "Pengumpulan Notion",
@@ -357,8 +357,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Terkumpul · Notion",
       tone: "good",
       completed: true,
-      summary: "Menerjemahkan kebutuhan koordinator ke satu user story terfokus dan diagram alur bercabang: jalur klarifikasi sementara via WhatsApp, jalur penetapan final sadar dengan alasan tertulis, serta peninjauan ulang saat respons berubah pasca-final.",
-      boundary: "Batas status: blueprint alur individu telah disusun di Notion dan naskah diskusi Forum Walk in Their Shoes siap diposting.",
+      summary: "Menyusun satu user story koordinator dan alur pengguna bercabang: klarifikasi Sementara lewat WhatsApp, penetapan Final dengan alasan tertulis, dan tinjau ulang ketika jawaban berubah sesudah Final.",
+      boundary: "Blueprint sudah disusun di Notion dan draf Forum Walk in Their Shoes tersedia di folder lokal.",
       links: [
         {
           label: "Pengumpulan Notion",
@@ -386,8 +386,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Aktif di Web · Siap Review",
       tone: "accent",
       completed: true,
-      summary: "Merancang wireframe enam keadaan layar dan membangun prototipe klik interaktif terisolasi di rute /q3-03 untuk menguji keterbacaan anggota wajib vs opsional, tahapan Confirmation Protocol, alasan keputusan, dan perubahan pasca-final.",
-      boundary: "Batas tahap: pemeriksaan fungsional dan responsivitas telah dilakukan mandiri; sesi review pengguna langsung dilaksanakan pada tahap evaluasi berikutnya.",
+      summary: "Membuat wireframe enam tampilan layar dan prototipe klik pada rute /q3-03 untuk menguji pemisahan anggota wajib dan opsional, tahapan Confirmation Protocol, alasan keputusan, dan perubahan sesudah Final.",
+      boundary: "Alur dan tampilan sudah diperiksa mandiri di peramban; review langsung bersama peserta luar menjadi langkah evaluasi berikutnya.",
       links: [
         {
           label: "Pengumpulan Notion",
@@ -420,7 +420,7 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Aktif di Web · Lulus Uji Internal",
       tone: "good",
       completed: true,
-      summary: "Membangun fungsi inti yang benar-benar memproses data baru di rute /q3-04-core: pembuatan multi-usulan dengan validasi ketat, penyimpanan persisten localStorage, ekspor/impor tautan #snapshot=, evaluasi kesiapan dinamis, serta dokumentasi 7 uji internal (IT-01–IT-07).",
+      summary: "Membangun fungsi inti di rute /q3-04-core yang memproses usulan baru dengan validasi input, penyimpanan di localStorage, tautan #snapshot=, perhitungan kesiapan dinamis, dan 7 uji internal (IT-01–IT-07).",
       boundary: "Tujuh skenario lulus pemeriksaan fungsi internal. Hasil uji pengguna tercatat di Q3.06. H1 tetap inconclusive.",
       links: [
         {
@@ -449,7 +449,7 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Tahap Berikutnya",
       tone: "warn",
       completed: false,
-      summary: "Mempresentasikan fungsi inti /q3-04-core, batasan H1 inconclusive, serta rancangan protokol pengujian kepada mentor untuk memperoleh umpan balik terarah dan rencana perbaikan sebelum uji pengguna.",
+      summary: "Menunjukkan aplikasi /q3-04-core, batas H1 inconclusive, dan rencana uji pengguna kepada mentor untuk mendapat masukan perbaikan.",
       boundary: "Artefak demo tersedia sebagai bahan konsultasi. Pelaksanaan konsultasi dan masukan mentor belum tercatat dalam arsip.",
       links: [
         {
@@ -652,8 +652,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Submitted · Notion",
       tone: "good",
       completed: true,
-      summary: "Mapped 10 everyday friction signals with Muhammad Faiz Roihan (Faiz S01–S05; I handled S06–S10). Signal S07 on repetitive WhatsApp group meeting coordination was prioritized for field investigation.",
-      boundary: "Evidence boundary: initial scores and time estimates were early screening heuristics, not proof of demand for a new standalone app.",
+      summary: "Mapped 10 everyday friction signals with Muhammad Faiz Roihan (Faiz S01–S05; I handled S06–S10). Signal S07 on repeated WhatsApp group scheduling became the focus for field study.",
+      boundary: "Initial scores and time estimates were early screening heuristics, not proof of demand for a new app.",
       links: [
         {
           label: "Notion Submission",
@@ -676,8 +676,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Submitted · Notion",
       tone: "good",
       completed: true,
-      summary: "Observed P01 coordinating a student group meeting via WhatsApp at Warkop Idola Keputih on Sep 17, 2026 (initial prompt 20:55, summary/compromise 20:58, announcement 21:00, full confirmation 21:51). Worked individually from Q1.03 onward.",
-      boundary: "Evidence boundary: single observed episode where I belonged to the group and helped frame the message; the 51-min post-announcement span is not claimed as lost work time.",
+      summary: "Observed P01 coordinating a student group meeting on WhatsApp at Warkop Idola Keputih on Sep 17, 2026 (initial message 20:55, summary/compromise 20:58, announcement 21:00, full confirmation 21:51). I worked individually from Q1.03 onward.",
+      boundary: "Single observed episode where I was part of the group and helped draft the opening message. The 51-minute gap after the announcement is not counted as lost work time.",
       links: [
         {
           label: "Notion Submission",
@@ -700,8 +700,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Submitted · Notion",
       tone: "good",
       completed: true,
-      summary: "Conducted in-person interviews on Sep 24, 2026 with P01 & P03 (coordinators) and P02 (member). Uncovered a key distinction: replying \"available\" in chat or polls does not automatically mean committed to a final slot.",
-      boundary: "Evidence boundary: grounded in participant-confirmed interview notes rather than verbatim audio transcripts.",
+      summary: "In-person interviews on Sep 24, 2026 with P01 and P03 (coordinators) and P02 (member). Main finding: replying \"available\" in chat or polls does not automatically mean someone is committed to a final slot.",
+      boundary: "Based on participant-confirmed interview notes rather than verbatim audio transcripts.",
       links: [
         {
           label: "Notion Submission",
@@ -724,8 +724,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Submitted · Notion",
       tone: "good",
       completed: true,
-      summary: "Synthesized observation and interview findings into affinity clusters, composite persona Raka, empathy map, and user journey. Prioritized PP02 (response completeness and certainty not visible together) as the critical pain.",
-      boundary: "Evidence boundary: Raka is a synthesis composite rather than a new participant; broad impact claims are bounded by Q1.06.",
+      summary: "Grouped observation and interview findings into an affinity map, composite persona Raka, empathy map, and user journey. PP02 (response completeness and certainty are not visible together) was selected as the critical pain.",
+      boundary: "Raka is a composite persona from the research notes, not a new participant. Early impact claims were narrowed later in Q1.06.",
       links: [
         {
           label: "Notion Submission",
@@ -748,8 +748,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Submitted · Notion",
       tone: "good",
       completed: true,
-      summary: "Stress-tested the problem statement via triangulation, bounded 5 Whys, stakeholder mapping, and P02 counterevidence. Chose a Refine decision to narrow focus onto reading response sufficiency and explaining coordinator rationale.",
-      boundary: "Evidence boundary: P02’s follow-up story linked 15–30 min meeting start delays to commuting/prior activities rather than waiting on chat replies.",
+      summary: "Checked the problem statement through triangulation, a bounded 5 Whys, stakeholder mapping, and P02 counterevidence. Chose Refine to focus on how coordinators judge whether responses are enough and explain their decision.",
+      boundary: "P02’s follow-up story linked 15–30 minute meeting delays to commuting and prior activities rather than waiting on chat replies.",
       links: [
         {
           label: "Notion Submission",
@@ -772,8 +772,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Submitted · Notion",
       tone: "good",
       completed: true,
-      summary: "Delivered an evidence-backed five-minute problem pitch (without jumping prematurely to product features), supported by an 8-slide deck, problem evidence brief, pitch recording, and individual Scroll log.",
-      boundary: "Archive boundary: companion PDF templates for Q&A, peer assessment, and revision sheet exist locally without claiming external review entries beyond recorded files.",
+      summary: "Prepared a five-minute pitch focused on user evidence and data limits without jumping to app features, along with an 8-slide deck, problem evidence brief, video recording, and individual Scroll log.",
+      boundary: "Blank companion PDF forms for Q&A, peer assessment, and revision sheet exist locally; no external review feedback is claimed beyond the archive.",
       links: [
         {
           label: "Notion Submission",
@@ -796,8 +796,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Submitted · Notion",
       tone: "good",
       completed: true,
-      summary: "Documented my evidence-backed perspective shift across Q1.02–Q1.07: moving from \"finding empty calendar slots\" toward understanding commitment certainty thresholds in group coordination.",
-      boundary: "Evidence boundary: grounded strictly in my own completed Q1 artifacts without fabricating external review dialogues.",
+      summary: "Traced how my view of the problem changed across Q1.02–Q1.07: moving from \"finding empty calendar slots\" to understanding when replies are certain enough to commit.",
+      boundary: "Based on my own Q1 artifacts without adding fabricated external review conversations.",
       links: [
         {
           label: "Notion Submission",
@@ -820,8 +820,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Submitted · Notion",
       tone: "good",
       completed: true,
-      summary: "Generated and compared six distinct solution alternatives for WhatsApp schedule coordination—ranging from lightweight chat protocols to a dedicated readiness board—analyzing benefits, risks, and assumptions.",
-      boundary: "Open score correction documented later: Decision Readiness Board’s true matrix score is 17/20 (not 20/20), while Confirmation Protocol scored 19/20.",
+      summary: "Compared six options for WhatsApp schedule coordination, from simple chat protocols to a readiness board, weighing the benefits, risks, and assumptions of each.",
+      boundary: "Score correction noted later: Decision Readiness Board’s matrix score is 17/20 (not 20/20), while Confirmation Protocol scored 19/20.",
       links: [
         {
           label: "Notion Submission",
@@ -844,8 +844,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Submitted · Notion",
       tone: "good",
       completed: true,
-      summary: "Selected Decision Readiness Board governed by Confirmation Protocol as the primary bet. Defined pre-experiment dual pass criteria for riskiest hypothesis H1/A3 against an information-equivalent chat summary.",
-      boundary: "Status boundary: canvas mappings and risk rankings represent pre-test design hypotheses rather than validated user value.",
+      summary: "Selected Decision Readiness Board with Confirmation Protocol as its operating rule. Set two pass criteria for hypothesis H1/A3 against an equivalent chat summary before running the test.",
+      boundary: "Canvas entries and risk scores here are pre-test assumptions, not validated user value.",
       links: [
         {
           label: "Notion Submission",
@@ -868,8 +868,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Submitted · Notion",
       tone: "good",
       completed: true,
-      summary: "Conducted exploratory R1–R3 prompts (8 WhatsApp questions) and paired scenario tests K1–K3 (scenarios C/D comparing chat summary vs board: equal 3/3 accuracy; reported mean reading duration 75s chat vs 40s board).",
-      boundary: "Evidence boundary: R1–R3 and K1–K3 are not automatically six unique individuals; raw stopwatch proof, original logs, and sequence controls in series K were incomplete.",
+      summary: "Ran exploratory R1–R3 prompts (8 WhatsApp questions) and paired scenario comparisons K1–K3 (scenarios C and D). Accuracy was equal (3/3 right on both chat and board), with reported average reading time of 75s on chat vs 40s on board.",
+      boundary: "R1–R3 and K1–K3 are not automatically six different people. Raw stopwatch logs, original messages, and sequence controls in series K were incomplete.",
       links: [
         {
           label: "Notion Submission",
@@ -892,8 +892,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Submitted · H1 Inconclusive",
       tone: "warn",
       completed: true,
-      summary: "Evaluated Q2.04 data rigorously against Q2.03 thresholds: numbers were directionally supportive, but procedural traceability was insufficient—establishing an H1 Inconclusive verdict and requiring further validation before full MVP.",
-      boundary: "Methodological commitment: H1 Inconclusive remains active until a fully instrumented re-test and status-update burden test (H3) are completed.",
+      summary: "Checked Q2.04 data against the Q2.03 criteria. The numbers gave an early signal for H1, but incomplete test logs kept the verdict Inconclusive and pointed to more validation before expanding the MVP.",
+      boundary: "H1 remains Inconclusive until a fully logged retest and a status-update burden test (H3) are run.",
       links: [
         {
           label: "Notion Submission",
@@ -921,8 +921,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Submitted · Notion",
       tone: "good",
       completed: true,
-      summary: "Connected the narrowed Q1 problem, open Q2.02 matrix score correction, Q2.03 hypothesis bet, separation of R vs K series in Q2.04, and Q2.05 decision into one auditable reasoning trail.",
-      boundary: "Scope boundary: represents Part B synthesis of my own project trail rather than claiming completion of a separate instructor-assigned case.",
+      summary: "Linked the narrowed Q1 problem, Q2.02 score correction, Q2.03 hypothesis bet, R vs K split in Q2.04, and Q2.05 decision into one reasoning map.",
+      boundary: "Covers Part B of my own project trail rather than a separate new case assigned by the instructor.",
       links: [
         {
           label: "Notion Submission",
@@ -950,8 +950,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Submitted · Notion",
       tone: "good",
       completed: true,
-      summary: "Reflected on shifting from the naive belief that \"structured visuals automatically help\" to demanding procedural traceability and weighing reading ease against manual status-update effort (H3).",
-      boundary: "Evidence boundary: critical synthesis of Q2.02–Q2.06 records without claiming new field experiments.",
+      summary: "Reflected on moving from assuming \"a tidy layout automatically helps\" to requiring complete test logs and weighing reading ease against manual update effort (H3).",
+      boundary: "Based on Q2.02–Q2.06 records with no new field tests.",
       links: [
         {
           label: "Notion Submission",
@@ -979,8 +979,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Submitted · Notion",
       tone: "good",
       completed: true,
-      summary: "Translated coordinator needs into one focused user story and a branching user flow separating provisional WhatsApp clarification, deliberate coordinator finalization with written rationale, and post-final drift review.",
-      boundary: "Status boundary: Notion blueprint is published and the Walk in Their Shoes forum post is drafted for peer exchange.",
+      summary: "Turned coordinator needs into one user story and a branching flow separating Provisional WhatsApp follow-up, coordinator finalization with a written reason, and post-final re-review.",
+      boundary: "The Notion blueprint is in place and the Walk in Their Shoes forum draft is ready locally.",
       links: [
         {
           label: "Notion Submission",
@@ -1008,8 +1008,8 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Live on Web · Ready for Review",
       tone: "accent",
       completed: true,
-      summary: "Designed a six-state screen wireframe and built an isolated clickable prototype on /q3-03 testing required vs optional grouping, Confirmation Protocol stages, coordinator rationale, and post-final drift.",
-      boundary: "Stage boundary: functional and responsive verification completed; live unguided participant review proceeds in the next evaluation step.",
+      summary: "Built a six-state wireframe and a clickable prototype on /q3-03 to test required vs optional grouping, Confirmation Protocol stages, coordinator reasons, and post-final changes.",
+      boundary: "Flows and layout were verified in the browser; unguided participant review comes in the next evaluation step.",
       links: [
         {
           label: "Notion Submission",
@@ -1042,7 +1042,7 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Live on Web · Internal Tests Passed",
       tone: "good",
       completed: true,
-      summary: "Built the working persistent core on /q3-04-core processing brand-new proposals with strict validation, localStorage persistence, #snapshot= link sharing, dynamic readiness evaluation, and 7 verified internal test scenarios (IT-01–IT-07).",
+      summary: "Built the working core on /q3-04-core for creating new proposals with input validation, localStorage persistence, #snapshot= link sharing, dynamic readiness checks, and 7 internal tests (IT-01–IT-07).",
       boundary: "Seven scenarios passed internal functional checks. Q3.06 documents participant testing. H1 remains inconclusive.",
       links: [
         {
@@ -1071,7 +1071,7 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       status: "Next Milestone",
       tone: "warn",
       completed: false,
-      summary: "Present the working /q3-04-core build, H1 inconclusive boundaries, and upcoming user-testing protocol to the mentor to gather actionable feedback and an iteration plan.",
+      summary: "Walk through the /q3-04-core build, H1 inconclusive limits, and upcoming user-testing plan with a mentor to get feedback before testing.",
       boundary: "Demo artifacts are available for the consultation. The archive has yet to record a mentor meeting or feedback.",
       links: [
         {

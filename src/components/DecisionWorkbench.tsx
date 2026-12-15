@@ -211,7 +211,7 @@ export const DecisionWorkbench: React.FC<DecisionWorkbenchProps> = ({
               <p>{locale === 'id'
                 ? `Baru ${readyCount} dari ${requiredMembers.length} anggota wajib yang pasti hadir. Final tersedia setelah semuanya mengonfirmasi.`
                 : `Only ${readyCount} of ${requiredMembers.length} required members have confirmed. Final is available once all confirm.`}</p>
-              <ul>{pendingRequired.map(m => <li key={m.id}><strong>{m.name}</strong> — {t.responses[m.response].label}</li>)}</ul>
+              <ul>{pendingRequired.map(m => <li key={m.id}><strong>{m.name}</strong>: {t.responses[m.response].label}</li>)}</ul>
               <button type="button" className="btn primary" onClick={onMarkProvisional} data-testid="btn-mark-provisional">
                 {t.workbench.markProvisionalBtn}
               </button>
@@ -310,7 +310,7 @@ export const DecisionWorkbench: React.FC<DecisionWorkbenchProps> = ({
                 <ul>
                   {pendingRequired.map((m) => (
                     <li key={m.id}>
-                      <strong>{m.name}</strong> — {t.responses[m.response].label}
+                      <strong>{m.name}</strong>: {t.responses[m.response].label}
                     </li>
                   ))}
                 </ul>
