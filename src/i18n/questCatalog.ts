@@ -566,12 +566,17 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       challengeName: "Prove Your Build!",
       title: "Pembelaan MVP dan jejak keputusan",
       deliverable: "Portofolio Evidence Defense, Scroll, dan Forum",
-      status: "Draf tersedia",
-      tone: "warn",
-      completed: false,
-      summary: "Draf merangkum bukti sejak penemuan masalah, demo MVP, kasus iterasi panel, batas kesiapan, dan lima tanya-jawab persiapan.",
-      boundary: "Status pengumpulan dan pelaksanaan pembelaan belum terverifikasi.",
+      status: "Terkumpul · Notion",
+      tone: "good",
+      completed: true,
+      summary: "Merangkum jejak bukti dari penemuan masalah, demo MVP, iterasi panel keputusan, batas kesiapan, serta lima tanya-jawab persiapan.",
+      boundary: "Status H1 tetap inconclusive dan kesiapan MVP tetap Conditionally Ready. Penilaian di myITS Classroom belum terverifikasi.",
       links: [
+        {
+          label: "Pengumpulan Notion",
+          href: "https://app.notion.com/p/Q3-10-Mohammad-Ferdinand-Valliandra-43b7d157485d80f0b0a8c0c3646ede26?source=copy_link",
+          kind: "submission"
+        },
         {
           label: "Brief Dosen",
           href: "https://idits.notion.site/377333dd1d2880dc8672c06d5aed5615",
@@ -585,12 +590,17 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       challengeName: "The Growth Behind The Build!",
       title: "Refleksi proses pembangunan",
       deliverable: "Portofolio Growth Retrospective, Scroll, dan Forum",
-      status: "Draf tersedia",
-      tone: "warn",
-      completed: false,
-      summary: "Draf membahas tiga momen yang mengubah cara menilai rancangan, memprioritaskan hambatan, dan mendokumentasikan bukti, beserta tiga komitmen.",
-      boundary: "Status pengumpulan belum terverifikasi.",
+      status: "Terkumpul · Notion",
+      tone: "good",
+      completed: true,
+      summary: "Membahas tiga momen yang mengubah cara menilai rancangan, memprioritaskan hambatan, dan mendokumentasikan bukti, disertai tiga komitmen lanjutan.",
+      boundary: "Refleksi disusun dari jejak nyata Q3.02–Q3.09 dengan adaptasi pengerjaan individu. Penilaian di myITS Classroom belum terverifikasi.",
       links: [
+        {
+          label: "Pengumpulan Notion",
+          href: "https://app.notion.com/p/Q3-11-Mohammad-Ferdinand-Valliandra-43b7d157485d80949060e45dd2741e8d?source=copy_link",
+          kind: "submission"
+        },
         {
           label: "Brief Dosen",
           href: "https://idits.notion.site/377333dd1d2880d09d5fdc2cf13e5483",
@@ -627,13 +637,23 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       code: "Q5.03",
       challengeName: "My Changemaker Story",
       title: "The Person I've Become!",
-      deliverable: "Video refleksi individu 3–5 menit, Scroll, dan Forum",
-      status: "Naskah video tersedia",
-      tone: "warn",
-      completed: false,
-      summary: "Naskah video lima bagian, peta perubahan diri, dan rencana visual autentik tersedia di Q5.03 beserta Scroll dan Forum.",
-      boundary: "Rekaman video dan status pengumpulan belum tersedia dalam arsip.",
+      deliverable: "Video refleksi individu 4 menit 50 detik, Scroll, dan Forum",
+      status: "Terkumpul · Notion & Video",
+      tone: "good",
+      completed: true,
+      summary: "Video refleksi 4 menit 50 detik (wajah dan suara sendiri) disertai ringkasan lima bagian cerita, peta perubahan diri, dan artefak autentik Q1–Q5.",
+      boundary: "Video refleksi sudah diunggah ke YouTube dan ditautkan di Notion. Status penilaian di myITS Classroom belum terverifikasi.",
       links: [
+        {
+          label: "Pengumpulan Notion",
+          href: "https://app.notion.com/p/Q5-03-Mohammad-Ferdinand-Valliandra-43b7d157485d80f7a1c1efc3db0d8091?source=copy_link",
+          kind: "submission"
+        },
+        {
+          label: "Video YouTube",
+          href: "https://youtu.be/_kJcdmRPDSY",
+          kind: "artifact"
+        },
         {
           label: "Brief Dosen",
           href: "https://idits.notion.site/377333dd1d28806ab136eb410b01b546",
@@ -1188,12 +1208,17 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       challengeName: "Prove Your Build!",
       title: "MVP Evidence and Decision Defense",
       deliverable: "Evidence Defense Portfolio, Scroll, and Forum",
-      status: "Draft available",
-      tone: "warn",
-      completed: false,
-      summary: "The draft covers the evidence trail, MVP demo, decision panel iteration, readiness limits, and five practice Q&As.",
-      boundary: "Submission and delivery of the defense are unverified.",
+      status: "Submitted · Notion",
+      tone: "good",
+      completed: true,
+      summary: "Covers the evidence trail from problem discovery, MVP demo, decision panel iteration, readiness limits, and five practice Q&As.",
+      boundary: "H1 remains inconclusive and MVP readiness stays Conditionally Ready. Grading in myITS Classroom is unverified.",
       links: [
+        {
+          label: "Notion Submission",
+          href: "https://app.notion.com/p/Q3-10-Mohammad-Ferdinand-Valliandra-43b7d157485d80f0b0a8c0c3646ede26?source=copy_link",
+          kind: "submission"
+        },
         {
           label: "Lecturer Brief",
           href: "https://idits.notion.site/377333dd1d2880dc8672c06d5aed5615",
@@ -1207,12 +1232,17 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       challengeName: "The Growth Behind The Build!",
       title: "Growth Retrospective",
       deliverable: "Growth Retrospective Portfolio, Scroll, and Forum",
-      status: "Draft available",
-      tone: "warn",
-      completed: false,
-      summary: "The draft describes three moments that changed how I evaluate designs, prioritize friction, and document evidence, followed by three commitments.",
-      boundary: "Submission is unverified.",
+      status: "Submitted · Notion",
+      tone: "good",
+      completed: true,
+      summary: "Describes three moments that changed how I evaluate designs, prioritize friction, and document evidence, followed by three next commitments.",
+      boundary: "Reflection draws on the Q3.02–Q3.09 record adapted for individual work. Grading in myITS Classroom is unverified.",
       links: [
+        {
+          label: "Notion Submission",
+          href: "https://app.notion.com/p/Q3-11-Mohammad-Ferdinand-Valliandra-43b7d157485d80949060e45dd2741e8d?source=copy_link",
+          kind: "submission"
+        },
         {
           label: "Lecturer Brief",
           href: "https://idits.notion.site/377333dd1d2880d09d5fdc2cf13e5483",
@@ -1249,13 +1279,23 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       code: "Q5.03",
       challengeName: "My Changemaker Story",
       title: "The Person I've Become!",
-      deliverable: "Individual 3–5 minute reflection video, Scroll, and Forum",
-      status: "Video script available",
-      tone: "warn",
-      completed: false,
-      summary: "Five-part video script, before-and-after transformation map, and authentic visual plan are drafted in Q5.03 alongside Scroll and Forum.",
-      boundary: "The archive has yet to record a video or a verified submission.",
+      deliverable: "Individual 4m50s reflection video, Scroll, and Forum",
+      status: "Submitted · Notion & Video",
+      tone: "good",
+      completed: true,
+      summary: "A 4-minute-50-second personal reflection video alongside a five-part story summary, transformation map, and authentic Q1–Q5 project artifacts.",
+      boundary: "The reflection video is published on YouTube and linked in Notion. Grading in myITS Classroom is unverified.",
       links: [
+        {
+          label: "Notion Submission",
+          href: "https://app.notion.com/p/Q5-03-Mohammad-Ferdinand-Valliandra-43b7d157485d80f7a1c1efc3db0d8091?source=copy_link",
+          kind: "submission"
+        },
+        {
+          label: "YouTube Video",
+          href: "https://youtu.be/_kJcdmRPDSY",
+          kind: "artifact"
+        },
         {
           label: "Lecturer Brief",
           href: "https://idits.notion.site/377333dd1d28806ab136eb410b01b546",
