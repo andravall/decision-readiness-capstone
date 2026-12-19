@@ -574,7 +574,7 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       links: [
         {
           label: "Pengumpulan Notion",
-          href: "https://app.notion.com/p/Q3-10-Mohammad-Ferdinand-Valliandra-43b7d157485d80f0b0a8c0c3646ede26?source=copy_link",
+          href: "https://app.notion.com/p/Q3-10_Mohammad-Ferdinand-Valliandra-43b7d157485d80f0b0a8c0c3646ede26",
           kind: "submission"
         },
         {
@@ -598,7 +598,7 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       links: [
         {
           label: "Pengumpulan Notion",
-          href: "https://app.notion.com/p/Q3-11-Mohammad-Ferdinand-Valliandra-43b7d157485d80949060e45dd2741e8d?source=copy_link",
+          href: "https://app.notion.com/p/Q3-11_Mohammad-Ferdinand-Valliandra-43b7d157485d80949060e45dd2741e8d",
           kind: "submission"
         },
         {
@@ -646,7 +646,7 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       links: [
         {
           label: "Pengumpulan Notion",
-          href: "https://app.notion.com/p/Q5-03-Mohammad-Ferdinand-Valliandra-43b7d157485d80f7a1c1efc3db0d8091?source=copy_link",
+          href: "https://app.notion.com/p/Q5-03_Mohammad-Ferdinand-Valliandra-43b7d157485d80f7a1c1efc3db0d8091",
           kind: "submission"
         },
         {
@@ -1216,7 +1216,7 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       links: [
         {
           label: "Notion Submission",
-          href: "https://app.notion.com/p/Q3-10-Mohammad-Ferdinand-Valliandra-43b7d157485d80f0b0a8c0c3646ede26?source=copy_link",
+          href: "https://app.notion.com/p/Q3-10_Mohammad-Ferdinand-Valliandra-43b7d157485d80f0b0a8c0c3646ede26",
           kind: "submission"
         },
         {
@@ -1240,7 +1240,7 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       links: [
         {
           label: "Notion Submission",
-          href: "https://app.notion.com/p/Q3-11-Mohammad-Ferdinand-Valliandra-43b7d157485d80949060e45dd2741e8d?source=copy_link",
+          href: "https://app.notion.com/p/Q3-11_Mohammad-Ferdinand-Valliandra-43b7d157485d80949060e45dd2741e8d",
           kind: "submission"
         },
         {
@@ -1288,7 +1288,7 @@ export const QUEST_CATALOG: Record<Locale, QuestTrailItem[]> = {
       links: [
         {
           label: "Notion Submission",
-          href: "https://app.notion.com/p/Q5-03-Mohammad-Ferdinand-Valliandra-43b7d157485d80f7a1c1efc3db0d8091?source=copy_link",
+          href: "https://app.notion.com/p/Q5-03_Mohammad-Ferdinand-Valliandra-43b7d157485d80f7a1c1efc3db0d8091",
           kind: "submission"
         },
         {
